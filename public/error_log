@@ -1,0 +1,854 @@
+[22-Jul-2025 05:24:54 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/InventoryController.php:484) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[31-Jul-2025 07:30:55 UTC] PHP Fatal error:  Cannot use Illuminate\Http\Request as Request because the name is already in use in /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php on line 13
+[31-Jul-2025 07:31:59 UTC] PHP Fatal error:  Cannot use App\Models\MasterTaxModel as MasterTaxModel because the name is already in use in /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php on line 21
+[01-Aug-2025 13:31:24 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/ProductController.php:334) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[08-Aug-2025 11:56:04 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[08-Aug-2025 11:56:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[08-Aug-2025 11:57:26 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[08-Aug-2025 11:57:31 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[08-Aug-2025 12:00:54 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[08-Aug-2025 12:01:28 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 05:21:36 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 05:21:55 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:102) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:24:17 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:51) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:24:48 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:51) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:24:57 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:51) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:25:00 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:51) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:25:07 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:51) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:25:07 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:51) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:25:26 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:02 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:03 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:04 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:05 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:07 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:07 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:08 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:09 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:24 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:26:41 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:54) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:28:50 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:59) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:28:52 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:59) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:29:10 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:59) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:29:13 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:59) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[11-Aug-2025 06:29:25 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:59) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[14-Aug-2025 07:19:22 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:105) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[14-Aug-2025 07:20:34 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:105) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[14-Aug-2025 07:21:09 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:105) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 11:22:47 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:195) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 12:46:46 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:183) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 12:51:41 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:182) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 12:51:49 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:182) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 12:52:14 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:182) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 12:52:44 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:200) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 12:53:31 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:200) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:26:09 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:26:38 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:26:42 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:27:17 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:29:25 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:34:19 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:37:49 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:38:06 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:38:22 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:39:51 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:203) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:42:55 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:46:22 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:207) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:47:20 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:208) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:48:27 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:208) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:49:09 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:208) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:49:13 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:208) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 13:49:50 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:209) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[20-Aug-2025 14:08:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:214) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 06:46:38 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:222) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 07:13:34 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 07:14:07 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 07:14:38 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 07:15:00 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 07:15:05 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 07:15:11 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[21-Aug-2025 07:16:09 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[22-Aug-2025 07:13:44 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:205) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[22-Aug-2025 09:27:55 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
+[22-Aug-2025 09:36:19 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home/v4masters/swimmingspoool.v4masters.com/app/Http/Controllers/PurchaseController.php:204) in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(2, 'Cannot modify h...', '/home/v4masters...', 322)
+#2 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.1 500 In...', true, 500)
+#3 /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): Symfony\Component\HttpFoundation\Response->send()
+#5 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home/v4masters/swimmingspoool.v4masters.com/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(ErrorException))
+#8 {main}
+  thrown in /home/v4masters/swimmingspoool.v4masters.com/vendor/symfony/http-foundation/Response.php on line 322
