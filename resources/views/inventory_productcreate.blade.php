@@ -46,6 +46,13 @@
 
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 
+
+    <!-- Tagify CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/@yaireo/tagify/dist/tagify.css">
+
+    <!-- Tagify JS -->
+    <script src="https://unpkg.com/@yaireo/tagify"></script>
+
     <!-- <link rel="stylesheet" href="dashborad.css">
 
   <link rel="stylesheet" href="menu.css"> -->
@@ -53,7 +60,6 @@
     <title>Create Product</title>
 
     <style>
-
         #varient_div {
 
             display: none;
@@ -126,7 +132,7 @@
 
         }
 
-  
+
 
 
 
@@ -168,25 +174,25 @@
 
         #descriptionEditor {
 
-    min-height: 80px;
+            min-height: 80px;
 
-    max-height: 200px;
+            max-height: 200px;
 
-    overflow-y: auto;
+            overflow-y: auto;
 
-    padding: 8px;
+            padding: 8px;
 
-    box-sizing: border-box;
+            box-sizing: border-box;
 
-}
+        }
 
-.ingredient-wrapper{
+        .ingredient-wrapper {
 
-     min-height: 38px;
+            min-height: 38px;
 
-         overflow-x: auto;
+            overflow-x: auto;
 
-}
+        }
 
 
 
@@ -235,7 +241,6 @@
             z-index: -1;
 
         }
-
     </style>
 
 </head>
@@ -254,7 +259,7 @@
 
         <!--<div class="sidebar bg-primary d-flex flex-column position-fixed h-100 colapse_sidebar">-->
 
-            @include('includes.sidebar')
+        @include('includes.sidebar')
 
         <!--</div>-->
 
@@ -276,7 +281,7 @@
 
                             <span class="text-black fs-5 fw-medium">Create New Product</span>
 
-                           
+
 
                             <div class="divider"></div>
 
@@ -284,59 +289,59 @@
 
                         </div>
 
-                        
-
-                          
-
-                              
-
-                            @if (session('success'))
-
-                                <div class="alert alert-success">
-
-                                    {{ session('success') }}
-
-                                </div>
-
-                            @endif
-
-                            
-
-                            
-
-                            
-
-                            @if (session('error'))
-
-                                <div class="alert alert-danger">
-
-                                    {{ session('error') }}
-
-                                </div>
-
-                            @endif
 
 
 
-                            @if ($errors->any())
 
-                                <div class="alert alert-danger">
 
-                                    <ul>
 
-                                        @foreach ($errors->all() as $error)
+                        @if (session('success'))
 
-                                            <li>{{ $error }}</li>
+                        <div class="alert alert-success">
 
-                                        @endforeach
+                            {{ session('success') }}
 
-                                    </ul>
+                        </div>
 
-                                </div>
+                        @endif
 
-                            @endif
 
-                              
+
+
+
+
+
+                        @if (session('error'))
+
+                        <div class="alert alert-danger">
+
+                            {{ session('error') }}
+
+                        </div>
+
+                        @endif
+
+
+
+                        @if ($errors->any())
+
+                        <div class="alert alert-danger">
+
+                            <ul>
+
+                                @foreach ($errors->all() as $error)
+
+                                <li>{{ $error }}</li>
+
+                                @endforeach
+
+                            </ul>
+
+                        </div>
+
+                        @endif
+
+
 
                         <div class="custom-wrapper-create-product mb-3">
 
@@ -392,33 +397,33 @@
 
                                         <div class="col-md-3">
 
-    <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center mb-1">
 
-        <label class="form-label m-0">Item Code/Barcode <span class="text-danger">*</span></label>
+                                                <label class="form-label m-0">Item Code/Barcode <span class="text-danger">*</span></label>
 
-        <div class="form-check m-0">
+                                                <div class="form-check m-0">
 
-            <input class="form-check-input" type="checkbox" id="autoGenerate" {{ $nextItemCode ? 'disabled' : '' }} />
+                                                    <input class="form-check-input" type="checkbox" id="autoGenerate" {{ $nextItemCode ? 'disabled' : '' }} />
 
-            <label class="form-check-label" for="autoGenerate">Auto Generate</label>
+                                                    <label class="form-check-label" for="autoGenerate">Auto Generate</label>
 
-        </div>
+                                                </div>
 
-    </div>
+                                            </div>
 
 
 
-    <input type="text" class="form-control" style="width: 100%;"
+                                            <input type="text" class="form-control" style="width: 100%;"
 
-        placeholder="Item Code/Barcode"
+                                                placeholder="Item Code/Barcode"
 
-        name="item_code"
+                                                name="item_code"
 
-        id="item_code"
+                                                id="item_code"
 
-        value="{{ old('item_code', $nextItemCode) }}" />
+                                                value="{{ old('item_code', $nextItemCode) }}" />
 
-</div>
+                                        </div>
 
 
 
@@ -452,13 +457,13 @@
 
                                             <select class="form-select" name="category" id="category">
 
-                                                <option value="" selected disabled hidden > select category</option>
+                                                <option value="" selected disabled hidden> select category</option>
 
                                                 @foreach ($categories as $category)
 
-                                                    <option value="{{ $category->id }}">{{ $category->category_name }}
+                                                <option value="{{ $category->id }}">{{ $category->category_name }}
 
-                                                    </option>
+                                                </option>
 
                                                 @endforeach
 
@@ -502,9 +507,9 @@
 
                                                 @foreach ($brands as $brand)
 
-                                                    <option value="{{ $brand->id }}">{{ $brand->brand_name }}
+                                                <option value="{{ $brand->id }}">{{ $brand->brand_name }}
 
-                                                    </option>
+                                                </option>
 
                                                 @endforeach
 
@@ -524,9 +529,9 @@
 
                                                 @foreach ($subbrands as $sub)
 
-                                                    <option value="{{ $sub->id }}">{{ $sub->subbrand_name }}
+                                                <option value="{{ $sub->id }}">{{ $sub->subbrand_name }}
 
-                                                    </option>
+                                                </option>
 
                                                 @endforeach
 
@@ -548,7 +553,7 @@
 
                                                 @foreach ($uoms as $uom)
 
-                                                    <option value="{{ $uom->id }}">{{ $uom->name }}</option>
+                                                <option value="{{ $uom->id }}">{{ $uom->name }}</option>
 
                                                 @endforeach
 
@@ -562,25 +567,25 @@
 
                                             <label class="form-label">HSN Code</label>
 
-           <input type="text"
+                                            <input type="text"
 
-       class="form-control"
+                                                class="form-control"
 
-       name="hsn_code"
+                                                name="hsn_code"
 
-       placeholder="HSN Code"
+                                                placeholder="HSN Code"
 
-      minlength="4"
+                                                minlength="4"
 
-       maxlength="8"
+                                                maxlength="8"
 
-       pattern="^\d{4,8}$"
+                                                pattern="^\d{4,8}$"
 
-       title="Enter 4 to 8 digits only"
+                                                title="Enter 4 to 8 digits only"
 
-       oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 8)" />
+                                                oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 8)" />
 
-                          </div>
+                                        </div>
 
                                         <div class="col-md-2">
 
@@ -588,19 +593,19 @@
 
                                                     class="text-danger">*</span></label>
 
-                                            <select class="form-select" name="purchase_tax" id="purchase_tax">
+                                            <select class="form-select" name="purchase_tax" id="purchase_tax" disabled>
 
                                                 <option value="">Select Purchase Tax</option>
 
                                                 @foreach ($purchaseTaxes as $tax)
 
-                                                    <option value="{{ $tax->id }}"
+                                                <option value="{{ $tax->id }}"
 
-                                                        data-rate="{{ $tax->rate }}">
+                                                    data-rate="{{ $tax->rate }}">
 
-                                                        {{ $tax->name }} ({{ $tax->rate }}%)
+                                                    {{ $tax->name }} ({{ $tax->rate }}%)
 
-                                                    </option>
+                                                </option>
 
                                                 @endforeach
 
@@ -636,25 +641,25 @@
 
                                         <!--</div>-->
 
-                                        
+
 
                                         <div class="col-md-2">
 
-    <label class="form-label">Sales Tax<span class="text-danger">*</span></label>
+                                            <label class="form-label">Sales Tax<span class="text-danger">*</span></label>
 
-    <select class="form-select" name="sales_tax" id="sales_tax">
+                                            <select class="form-select" name="sales_tax" id="sales_tax">
 
-        <option value="">Select Sales Tax</option>
+                                                <option value="">Select Sales Tax</option>
 
-        @foreach ($salesTaxes as $tax)
+                                                @foreach ($salesTaxes as $tax)
 
-            <option value="{{ $tax->rate }}">{{ $tax->name }} - {{ $tax->rate }}%</option>
+                                                <option value="{{ $tax->rate }}">{{ $tax->name }} - {{ $tax->rate }}%</option>
 
-        @endforeach
+                                                @endforeach
 
-    </select>
+                                            </select>
 
-</div>
+                                        </div>
 
 
 
@@ -676,15 +681,15 @@
 
                                                 <input class="form-check-input" type="checkbox" id="sales_tax_including"
 
-                                                    name="sales_tax_including" />
+                                                    name="sales_tax_including" checked />
 
                                                 <label class="form-check-label" for="sales_tax_including">Sales Tax Including</label>
 
                                             </div>
 
-                                        
 
-                                        
+
+
 
                                             <!--<div class="form-check mb-2">-->
 
@@ -764,7 +769,7 @@
 
                                     <!--            style=" padding: 0 8px;">-->
 
-                                                <!-- Tags will be added here dynamically -->
+                                    <!-- Tags will be added here dynamically -->
 
                                     <!--            <input type="text" class="form-control border-0"-->
 
@@ -798,53 +803,53 @@
 
 
 
-                         <div class="row mb-3">
+                                    <div class="row mb-3">
 
-    <div class="col-md-12">
+                                        <div class="col-md-12">
 
-        <label class="form-label">Description</label>
+                                            <label class="form-label">Description</label>
 
-        <div class="border p-2 rounded bg-light" style="min-height: 150px">
+                                            <div class="border p-2 rounded bg-light" style="min-height: 150px">
 
-            <!-- Toolbar -->
+                                                <!-- Toolbar -->
 
-            <div class="d-flex flex-wrap gap-2 mb-2">
+                                                <div class="d-flex flex-wrap gap-2 mb-2">
 
-                <button type="button" class="btn btn-sm btn-light" onclick="formatText('bold')"><b>B</b></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="formatText('bold')"><b>B</b></button>
 
-                <button type="button" class="btn btn-sm btn-light" onclick="formatText('italic')"><i>I</i></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="formatText('italic')"><i>I</i></button>
 
-                <button type="button" class="btn btn-sm btn-light" onclick="formatText('underline')"><u>U</u></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="formatText('underline')"><u>U</u></button>
 
-                <button type="button" class="btn btn-sm btn-light" onclick="formatText('foreColor', 'red')"><i class="bi bi-paint-bucket"></i></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="formatText('foreColor', 'red')"><i class="bi bi-paint-bucket"></i></button>
 
-                <button type="button" class="btn btn-sm btn-light" onclick="formatText('insertUnorderedList')"><i class="bi bi-list-ul"></i></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="formatText('insertUnorderedList')"><i class="bi bi-list-ul"></i></button>
 
-                <button type="button" class="btn btn-sm btn-light" onclick="formatText('insertOrderedList')"><i class="bi bi-list-ol"></i></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="formatText('insertOrderedList')"><i class="bi bi-list-ol"></i></button>
 
-                <button type="button" class="btn btn-sm btn-light" onclick="formatText('formatBlock', 'pre')"><i class="bi bi-code-slash"></i></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="formatText('formatBlock', 'pre')"><i class="bi bi-code-slash"></i></button>
 
-                <button type="button" class="btn btn-sm btn-light" onclick="saveDescription()"><i class="bi bi-save"></i></button>
+                                                    <button type="button" class="btn btn-sm btn-light" onclick="saveDescription()"><i class="bi bi-save"></i></button>
 
-            </div>
-
-
-
-            <!-- Editable Div -->
-
-            <div contenteditable="true" id="descriptionEditor" class="form-control bg-white" style="min-height: 120px;"></div>
+                                                </div>
 
 
 
-            <!-- Hidden input to hold the value -->
+                                                <!-- Editable Div -->
 
-            <input type="hidden" name="description" id="descriptionInput" />
+                                                <div contenteditable="true" id="descriptionEditor" class="form-control bg-white" style="min-height: 120px;"></div>
 
-        </div>
 
-    </div>
 
-</div>
+                                                <!-- Hidden input to hold the value -->
+
+                                                <input type="hidden" name="description" id="descriptionInput" />
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
 
 
 
@@ -898,7 +903,7 @@
 
                                     <!--                    <div class="col-auto">-->
 
-                                                            <!-- Click to remove this row -->
+                                    <!-- Click to remove this row -->
 
                                     <!--                        <a href="javascript:void(0);"-->
 
@@ -950,13 +955,14 @@
 
                             <div class="row mb-3">
 
+
                                 <div class="col-md-2">
 
                                     <label class="form-label">Purchase Price<span class="text-danger">*</span></label>
 
                                     <input type="number" class="form-control" placeholder="0.00"
 
-                                        name="purchase_price" />
+                                        name="purchase_price" id="purchase_price" />
 
                                 </div>
 
@@ -966,7 +972,7 @@
 
                                     <input type="number" class="form-control" placeholder="0"
 
-                                        name="landing_cost" />
+                                        name="landing_cost" id="landing_cost" readonly />
 
                                 </div>
 
@@ -974,7 +980,7 @@
 
                                     <label class="form-label">MRP<span class="text-danger">*</span></label>
 
-                                    <input type="number" class="form-control" placeholder="0.00" name="mrp" />
+                                    <input type="number" class="form-control" placeholder="0.00" name="mrp" id="mrp" />
 
                                 </div>
 
@@ -990,7 +996,7 @@
 
                                         <input type="number" class="form-control" placeholder="0.00"
 
-                                            name="selling_discount" />
+                                            name="selling_discount" id="selling_discount" />
 
                                     </div>
 
@@ -1002,7 +1008,7 @@
 
                                     <input type="number" class="form-control" placeholder="0.00"
 
-                                        name="selling_price" />
+                                        name="selling_price" id="selling_price" />
 
                                 </div>
 
@@ -1016,7 +1022,7 @@
 
                                         <input type="number" class="form-control" placeholder="0"
 
-                                            name="selling_margin" />
+                                            name="selling_margin" id="selling_margin" />
 
                                     </div>
 
@@ -1120,33 +1126,38 @@
 
 
 
- <div class="col-md-9">
+                                                <div class="col-md-9">
 
                                                     <label class="form-label">Option Values<span
 
                                                             class="text-danger">*</span></label>
 
-                                                    <input type="text" class="form-control option-values"
+                                                    <input type="text" class="option-values"
 
                                                         id="option_values_input" name="variant_options[][values]"
 
-                                                        placeholder="Enter Option Value (comma-separated)">
+                                                        placeholder="Enter Option Value (comma-separated)" style="width:0px; height:0px; border:none;">
+                                                    <input type="text" class="form-control option_value_input">
 
                                                 </div>
 
-<!-- <div class="col-md-9">-->
 
-<!--    <label class="form-label">Option Values<span class="text-danger">*</span></label>-->
 
-<!--    <div class="form-control d-flex flex-wrap align-items-start gap-1 option-values-container" style="min-height:38px;">-->
+                                                
 
-<!--        <input type="text" class="border-0 flex-grow-1 option-values-input" placeholder="Type and press Enter" style="outline:none;min-width:100px;">-->
+                                                <!-- <div class="col-md-9">-->
 
-<!--    </div>-->
+                                                <!--    <label class="form-label">Option Values<span class="text-danger">*</span></label>-->
 
-<!--    <input type="hidden" class="option-values-hidden" name="variant_options[][values]">-->
+                                                <!--    <div class="form-control d-flex flex-wrap align-items-start gap-1 option-values-container" style="min-height:38px;">-->
 
-<!--</div>-->
+                                                <!--        <input type="text" class="border-0 flex-grow-1 option-values-input" placeholder="Type and press Enter" style="outline:none;min-width:100px;">-->
+
+                                                <!--    </div>-->
+
+                                                <!--    <input type="hidden" class="option-values-hidden" name="variant_options[][values]">-->
+
+                                                <!--</div>-->
 
 
 
@@ -1548,23 +1559,23 @@
 
                         <div class="mb-3">
 
-    <label for="barcodeLength" class="form-label">Barcode Length</label>
+                            <label for="barcodeLength" class="form-label">Barcode Length</label>
 
-    <select class="form-select" id="barcodeLength">
+                            <select class="form-select" id="barcodeLength">
 
-        <option value="">Select Length</option>
+                                <option value="">Select Length</option>
 
-        <option value="1">1</option>
+                                <option value="1">1</option>
 
-        <option value="2">2</option>
+                                <option value="2">2</option>
 
-        <option value="3">3</option>
+                                <option value="3">3</option>
 
-        <option value="4">4</option>
+                                <option value="4">4</option>
 
-    </select>
+                            </select>
 
-</div>
+                        </div>
 
 
 
@@ -1599,7 +1610,6 @@
 <script src="{{ asset('js/contactpage.js') }}"></script>
 
 <script>
-
     $(document).ready(function() {
 
 
@@ -1624,11 +1634,26 @@
 
                             </div>
 
-                            <div class="col-md-9">
+                            <!--<div class="col-md-9">
 
                                 <label class="form-label">Option Values<span class="text-danger">*</span></label>
 
                                 <input type="text" class="form-control option-values" name="variant_options[][values]" placeholder="Enter Option Value (comma-separated)">
+
+                            </div>-->
+
+                            <div class="col-md-9">
+
+                                <label class="form-label">Option Values<span
+
+                                        class="text-danger">*</span></label>
+
+                                <input type="text" class="option-values"
+
+                                    id="option_values_input" name="variant_options[][values]"
+
+                                    placeholder="Enter Option Value (comma-separated)">
+                                <input type="text" class="form-control option_value_input">
 
                             </div>
 
@@ -1648,88 +1673,143 @@
 
         }
 
-// function getVariantFormHtml() {
+        
+        let current_varient_index = 1;
 
-//     return `
+        document.getElementById("addNewVariant").addEventListener("click", function() {
+            current_varient_index++;
 
-//         <div class="row mb-3 border py-2 pe-2 me-1 variant-block">
+            let newDiv = document.createElement('div');
+            newDiv.className = "row mb-3 border py-2 pe-2 me-1 variant-block";
+            newDiv.dataset.index = current_varient_index;
 
-//             <div class="col-md-11">
+            let variant_innerhtml=`
 
-//                 <div class="row">
+                <div class="col-md-11">
 
-//                     <div class="col-md-3">
+                    <div class="row">
 
-//                         <label class="form-label">Option Name<span class="text-danger">*</span></label>
+                        <div class="col-md-3">
 
-//                         <input type="text" class="form-control option-name" name="variant_options[][name]" placeholder="Eg. Size, Color">
+                            <label class="form-label">Option Name<span class="text-danger">*</span></label>
 
-//                     </div>
+                            <input type="text" class="form-control option-name" name="variant_options[][name]" placeholder="Eg. Size, Color">
 
-//                     <div class="col-md-9">
+                        </div>
 
-//                         <label class="form-label">Option Values<span class="text-danger">*</span></label>
+                        <!--<div class="col-md-9">
 
-//                         <div class="form-control d-flex flex-wrap align-items-start gap-1 option-values-container" style="min-height:38px;">
+                            <label class="form-label">Option Values<span class="text-danger">*</span></label>
 
-//                             <input type="text" class="border-0 flex-grow-1 option-values-input" placeholder="Type and press Enter" style="outline:none;min-width:100px;">
+                            <input type="text" class="form-control option-values" name="variant_options[][values]" placeholder="Enter Option Value (comma-separated)">
 
-//                         </div>
+                        </div>-->
 
-//                         <input type="hidden" class="option-values-hidden" name="variant_options[][values]">
+                        <div class="col-md-9">
 
-//                     </div>
+                            <label class="form-label">Option Values<span
 
-//                 </div>
+                                    class="text-danger">*</span></label>
 
-//             </div>
+                            <input type="text" class="option-values option_fill_input_${current_varient_index}"
 
-//             <div class="col-md-1 d-flex justify-content-center align-items-center">
+                                id="option_values_input" name="variant_options[][values]"
 
-//                 <i class="fa-regular fa-circle-xmark text-danger fs-5 delete-variant" style="cursor:pointer;"></i>
+                                placeholder="Enter Option Value (comma-separated)"
+                                
+                                style="width:0px; height:0px; border:none;">
+                            <input type="text" class="form-control" id="option_value_input_${current_varient_index}">
 
-//             </div>
+                        </div>
 
-//         </div>
+                    </div>
 
-//     `;
+                </div>
 
-// }
+                <div class="col-md-1 d-flex justify-content-center align-items-center">
 
+                    <i class="fa-regular fa-circle-xmark text-danger fs-5 delete-variant" style="cursor:pointer;"></i>
 
+                </div>`;
 
-        // Add only 1 default variant row on page load
+            newDiv.innerHTML = variant_innerhtml;
 
-        // $('.varient_form_container').append(getVariantFormHtml());
+            
 
+            document.querySelector('.varient_form_container').appendChild(newDiv);
 
-
-        // Handle Add New
-
-        $('#addNewVariant').on('click', function() {
-
-            $('.varient_form_container').append(getVariantFormHtml());
-
-        });
-
+            console.log(`#option_value_input_${current_varient_index}`);
 
 
-        // Handle Delete
 
-        $(document).on('click', '.delete-variant', function() {
+            let input = document.querySelector(`#option_value_input_${current_varient_index}`);
+            let tagify = new Tagify(input, {
+                delimiters: ",",
+                whitelist: [],
+                dropdown: {
+                    enabled: 0
+                }
+            });
 
-            $(this).closest('.variant-block').remove();
 
-        });
+            // A reusable function to update tags
+            function updateTags() {
+                // Get all current tags
+                const allTags = tagify.value.map(tag => tag.value);
+
+                // Join them with commas
+                const tagsString = allTags.join(',');
+
+                // Update hidden input (based on current variant index)
+                document.querySelector(`.option_fill_input_${current_varient_index}`).value = tagsString;
+
+                // Regenerate table
+                generateVariantsTable();
+            }
+
+            // Listen for both adding and removing tags
+            tagify.on('add', updateTags);
+            tagify.on('remove', updateTags);
+            tagify.on('change', updateTags);
+
+            newDiv.querySelector('.delete-variant').addEventListener('click', function(e) {
+
+                if (e.target.closest('.variant-block')) {
+
+                    const row = e.target.closest('.variant-block');
+
+                    if (row) row.remove();
+
+                    generateVariantsTable();
+
+                }
+
+            });
+
+
+           
+            
+        })
+
+        
+        
+
+
+        // document.querySelector(`#option_value_input_${current_varient_index}`).addEventListener("input", function() {
+        //     console.log(this.value);
+        //     document.querySelector(`.option_fill_input_${current_varient_index}`).value = this.value;
+        //     generateVariantsTable();
+        // })
+
+        
+
 
 
 
     });
-
 </script>
 
 <script>
-
     $(document).ready(function() {
 
         const ingredients = [];
@@ -1805,11 +1885,9 @@
         });
 
     });
-
 </script>
 
 <script>
-
     $(document).ready(function() {
 
         $('#autoGenerate').change(function() {
@@ -1853,11 +1931,9 @@
         });
 
     });
-
 </script>
 
 <script>
-
     document.addEventListener('DOMContentLoaded', function() {
 
         const productNameInput = document.getElementById('productNameInput');
@@ -1877,11 +1953,9 @@
         }
 
     });
-
 </script>
 
 <script>
-
     // document.getElementById("addMore").addEventListener("click", function(e) {
 
     //     e.preventDefault();
@@ -1938,29 +2012,29 @@
 
     // });
 
-    
-
-    document.getElementById("addMore").addEventListener("click", function (e) {
-
-    e.preventDefault();
 
 
+    document.getElementById("addMore").addEventListener("click", function(e) {
 
-    const container = document.getElementById("nutritionContainer");
+        e.preventDefault();
 
 
 
-    const currentCount = container.querySelectorAll(".nutrition-row").length;
+        const container = document.getElementById("nutritionContainer");
 
 
 
-    const row = document.createElement("div");
-
-    row.className = "row align-items-center mb-2 nutrition-row";
+        const currentCount = container.querySelectorAll(".nutrition-row").length;
 
 
 
-    row.innerHTML = `
+        const row = document.createElement("div");
+
+        row.className = "row align-items-center mb-2 nutrition-row";
+
+
+
+        row.innerHTML = `
 
         <div class="col-auto fw-bold number-col">${currentCount + 1}</div>  
 
@@ -1990,9 +2064,9 @@
 
 
 
-    container.appendChild(row);
+        container.appendChild(row);
 
-});
+    });
 
 
 
@@ -2021,11 +2095,9 @@
         }
 
     });
-
 </script>
 
 <script>
-
     // Setup CSRF token for Laravel
 
     $.ajaxSetup({
@@ -2204,25 +2276,25 @@
 
                 language: {
 
-    noResults: function(params) {
+                    noResults: function(params) {
 
-        const term = (params && params.term) ? params.term.trim() : '';
+                        const term = (params && params.term) ? params.term.trim() : '';
 
-        const type = selector.replace('#', '');
-
-
-
-        // Skip "+ Add" for sub_category and sub_brand
-
-        if (type === 'sub_category' || type === 'sub_brand') {
-
-            return "No results found";
-
-        }
+                        const type = selector.replace('#', '');
 
 
 
-        return `
+                        // Skip "+ Add" for sub_category and sub_brand
+
+                        if (type === 'sub_category' || type === 'sub_brand') {
+
+                            return "No results found";
+
+                        }
+
+
+
+                        return `
 
         <div class="text-center py-2">
 
@@ -2240,15 +2312,15 @@
 
         `;
 
-    }
+                    }
 
-}
+                }
 
 
 
             });
 
-    // data-type="${type}" data-term="${term}">
+            // data-type="${type}" data-term="${term}">
 
             // Handle Enter Key for adding new item
 
@@ -2296,53 +2368,53 @@
 
             // });
 
-              
+
 
             $(selector).on('select2:open', function() {
 
-    const type = selector.replace('#', '');
-
-    
-
-    // Skip Enter add functionality for sub_category and sub_brand
-
-    if (type === 'sub_category' || type === 'sub_brand') {
-
-        return;
-
-    }
+                const type = selector.replace('#', '');
 
 
 
-    setTimeout(() => {
+                // Skip Enter add functionality for sub_category and sub_brand
 
-        let searchBox = $('.select2-container--open .select2-search__field');
-
-        searchBox.off('keydown.addOnEnter').on('keydown.addOnEnter', function(e) {
-
-            if (e.key === 'Enter') {
-
-                e.preventDefault();
-
-                const term = searchBox.val().trim();
-
-                if (!term) {
-
-                    alert("Please enter a value to add.");
+                if (type === 'sub_category' || type === 'sub_brand') {
 
                     return;
 
                 }
 
-                addNewType(term, type);
 
-            }
 
-        });
+                setTimeout(() => {
 
-    }, 100);
+                    let searchBox = $('.select2-container--open .select2-search__field');
 
-});
+                    searchBox.off('keydown.addOnEnter').on('keydown.addOnEnter', function(e) {
+
+                        if (e.key === 'Enter') {
+
+                            e.preventDefault();
+
+                            const term = searchBox.val().trim();
+
+                            if (!term) {
+
+                                alert("Please enter a value to add.");
+
+                                return;
+
+                            }
+
+                            addNewType(term, type);
+
+                        }
+
+                    });
+
+                }, 100);
+
+            });
 
 
 
@@ -2386,41 +2458,41 @@
 
         $(document).on('click', '.select2-add-new', function() {
 
-    const type = $(this).data('type');
+            const type = $(this).data('type');
 
 
 
-    if (type === 'sub_category' || type === 'sub_brand') {
+            if (type === 'sub_category' || type === 'sub_brand') {
 
-        return; // Do nothing
+                return; // Do nothing
 
-    }
-
-
-
-    let term = $(this).data('term');
-
-    if (!term || term.trim() === "") {
-
-        term = $('.select2-container--open .select2-search__field').val();
-
-    }
+            }
 
 
 
-    if (!term || term.trim() === "") {
+            let term = $(this).data('term');
 
-        alert("Please enter a value to add.");
+            if (!term || term.trim() === "") {
 
-        return;
+                term = $('.select2-container--open .select2-search__field').val();
 
-    }
+            }
 
 
 
-    addNewType(term, type);
+            if (!term || term.trim() === "") {
 
-});
+                alert("Please enter a value to add.");
+
+                return;
+
+            }
+
+
+
+            addNewType(term, type);
+
+        });
 
 
 
@@ -2542,7 +2614,7 @@
 
                                                 "Please enter a value to add."
 
-                                                );
+                                            );
 
                                             return;
 
@@ -2591,7 +2663,6 @@
     //                                     </span>
 
     //                                 </div>
-
 </script>
 
 
@@ -2605,7 +2676,6 @@
 
 
 <script>
-
     function add_varient_form() {
 
         const container = document.querySelector('.varient_form_container');
@@ -2897,11 +2967,9 @@
         generateVariantsTable(); // this rebuilds the table
 
     }
-
 </script>
 
 <script>
-
     function getCombinations(arr) {
 
         return arr.reduce((acc, val) => {
@@ -2924,93 +2992,93 @@
 
     }
 
-function generateVariantsTable() {
+    function generateVariantsTable() {
 
-    const optionNames = document.querySelectorAll('.option-name');
+        const optionNames = document.querySelectorAll('.option-name');
 
-    const optionValues = document.querySelectorAll('.option-values');
+        const optionValues = document.querySelectorAll('.option-values');
 
-    const variantsTableBody = document.querySelector('.variant-table-body');
-
-
-
-    let optionGroups = [];
+        const variantsTableBody = document.querySelector('.variant-table-body');
 
 
 
-    optionValues.forEach((input, i) => {
-
-        const values = input.value.split(',').map(v => v.trim()).filter(Boolean);
-
-        const name = optionNames[i].value.trim() || `Option${i + 1}`;
+        let optionGroups = [];
 
 
 
-        if (values.length > 0) {
+        optionValues.forEach((input, i) => {
 
-            optionGroups.push(values.map(value => ({
+            const values = input.value.split(',').map(v => v.trim()).filter(Boolean);
 
-                name,
-
-                value
-
-            })));
-
-        }
-
-    });
+            const name = optionNames[i].value.trim() || `Option${i + 1}`;
 
 
 
-    if (optionGroups.length === 0) {
+            if (values.length > 0) {
 
-        return;
+                optionGroups.push(values.map(value => ({
 
-    }
+                    name,
 
+                    value
 
+                })));
 
-    variantsTableBody.innerHTML = '';
+            }
 
-
-
-    const combinations = getCombinations(optionGroups);
-
-    const baseItemCode = document.querySelector('input[name="item_code"]').value.trim();
+        });
 
 
 
-    combinations.forEach((combo, index) => {
+        if (optionGroups.length === 0) {
 
-        const variantLabel = combo.map(c => c.value).join(' / ');
-
-
-
-        // Handle auto-increment item codes like abc12, xyz007, etc.
-
-        const match = baseItemCode.match(/^([a-zA-Z]*)(\d+)$/);
-
-        let fullItemCode = baseItemCode;
-
-
-
-        if (match) {
-
-            const prefix = match[1];
-
-            const baseNumber = parseInt(match[2]);
-
-            const totalDigits = match[2].length;
-
-            const newNumber = (baseNumber + index).toString().padStart(totalDigits, '0');
-
-            fullItemCode = prefix + newNumber;
+            return;
 
         }
 
 
 
-        const row = `
+        variantsTableBody.innerHTML = '';
+
+
+
+        const combinations = getCombinations(optionGroups);
+
+        const baseItemCode = document.querySelector('input[name="item_code"]').value.trim();
+
+
+
+        combinations.forEach((combo, index) => {
+
+            const variantLabel = combo.map(c => c.value).join(' / ');
+
+
+
+            // Handle auto-increment item codes like abc12, xyz007, etc.
+
+            const match = baseItemCode.match(/^([a-zA-Z]*)(\d+)$/);
+
+            let fullItemCode = baseItemCode;
+
+
+
+            if (match) {
+
+                const prefix = match[1];
+
+                const baseNumber = parseInt(match[2]);
+
+                const totalDigits = match[2].length;
+
+                const newNumber = (baseNumber + index).toString().padStart(totalDigits, '0');
+
+                fullItemCode = prefix + newNumber;
+
+            }
+
+
+
+            const row = `
 
   <tr>
 
@@ -3062,11 +3130,11 @@ function generateVariantsTable() {
 
 
 
-        variantsTableBody.insertAdjacentHTML('beforeend', row);
+            variantsTableBody.insertAdjacentHTML('beforeend', row);
 
-    });
+        });
 
-}
+    }
 
 
 
@@ -3105,13 +3173,11 @@ function generateVariantsTable() {
         }, 50);
 
     });
-
 </script>
 
 
 
 <script>
-
     let values_Count = 0
 
     let values_details = {};
@@ -3238,13 +3304,13 @@ function generateVariantsTable() {
 
         let product_form = document.getElementById("product_form");
 
-//  if (!product_form.checkValidity()) {
+        //  if (!product_form.checkValidity()) {
 
-//         product_form.reportValidity(); // Show browser validation messages
+        //         product_form.reportValidity(); // Show browser validation messages
 
-//         return;
+        //         return;
 
-//     }
+        //     }
 
 
 
@@ -3252,9 +3318,9 @@ function generateVariantsTable() {
 
         console.log(jsonData); // Just for checking
 
-// alert(jsonData);
+        // alert(jsonData);
 
-//  alert("Description: " + document.getElementById("descriptionInput").value);
+        //  alert("Description: " + document.getElementById("descriptionInput").value);
 
 
 
@@ -3263,15 +3329,9 @@ function generateVariantsTable() {
         product_form.submit(); // ← You missed the parentheses
 
     }
-
-
-
-
-
 </script>
 
 <script>
-
     // Global utility function to display a custom modal for alerts or confirmations
 
     function showModal(message, type = 'alert', onConfirm = null, onCancel = null) {
@@ -3339,11 +3399,9 @@ function generateVariantsTable() {
         modal.style.display = 'flex'; // Display the modal using flexbox for centering
 
     }
-
 </script>
 
 <script>
-
     // --- New Button Functionality Implementations ---
 
 
@@ -3419,36 +3477,57 @@ function generateVariantsTable() {
                     if (nutritionContainer.length) {
 
                         nutritionContainer.html(
+                            `
+                            <
+                            div class = "row align-items-center mb-2 nutrition-row" >
 
-                                <div class="row align-items-center mb-2 nutrition-row">
+                            <
+                            div class = "col-auto fw-bold" > 1 < /div>
 
-                                    <div class="col-auto fw-bold">1</div>
+                            <
+                            div class = "col" >
 
-                                    <div class="col">
+                            <
+                            input type = "text"
+                            class = "form-control"
+                            placeholder = "Nutrition Name"
+                            name = "nutritions[0][name]" / >
 
-                                        <input type="text" class="form-control" placeholder="Nutrition Name" name="nutritions[0][name]" />
+                            <
+                            /div>
 
-                                    </div>
+                            <
+                            div class = "col" >
 
-                                    <div class="col">
+                            <
+                            input type = "text"
+                            class = "form-control"
+                            placeholder = "Nutrition Value"
+                            name = "nutritions[0][value]" / >
 
-                                        <input type="text" class="form-control" placeholder="Nutrition Value" name="nutritions[0][value]" />
+                            <
+                            /div>
 
-                                    </div>
+                            <
+                            div class = "col-auto" >
 
-                                    <div class="col-auto">
+                            <
+                            button class = "btn btn-sm btn-link text-danger d-none remove-row"
+                            type = "button" >
 
-                                        <button class="btn btn-sm btn-link text-danger d-none remove-row" type="button">
+                            <
+                            i class = "bi bi-x-circle" > < /i>
 
-                                            <i class="bi bi-x-circle"></i>
+                            <
+                            /button>
 
-                                        </button>
+                            <
+                            /div>
 
-                                    </div>
+                            <
+                            /div>`
 
-                                </div>
-
-                            );
+                        );
 
                         // Reset nutritionCount and updateRemoveButtons if they are globally accessible or in the same scope
 
@@ -3563,7 +3642,6 @@ function generateVariantsTable() {
     // The original 'Save' button is handled by onclick="submit_form()" as per your existing code.
 
     // No new JavaScript is added for the 'Save' button here.
-
 </script>
 
 
@@ -3571,7 +3649,6 @@ function generateVariantsTable() {
 
 
 <script>
-
     function formatText(command, value = null) {
 
         document.execCommand(command, false, value);
@@ -3586,9 +3663,9 @@ function generateVariantsTable() {
 
         document.getElementById("descriptionInput").value = content;
 
-        
 
-        
+
+
 
     }
 
@@ -3597,15 +3674,9 @@ function generateVariantsTable() {
     // Optionally update hidden input on blur (or form submit)
 
     document.getElementById("descriptionEditor").addEventListener("blur", saveDescription);
-
-    
-
-
-
 </script>
 
 <script>
-
     document.addEventListener('click', function(e) {
 
         if (e.target.closest('.remove-nutrition')) {
@@ -3617,11 +3688,9 @@ function generateVariantsTable() {
         }
 
     });
-
 </script>
 
-<script>
-
+<!-- <script>
     $(document).ready(function() {
 
         function clearIfSalesTaxSelected() {
@@ -3665,11 +3734,9 @@ function generateVariantsTable() {
         });
 
     });
-
 </script>
 
 <script>
-
     $(document).ready(function() {
 
         $('input[name="mrp"]').on('input', function() {
@@ -3685,10 +3752,9 @@ function generateVariantsTable() {
         });
 
     });
+</script> -->
 
-</script>
-
-<script>
+<!-- <script>
 
     let purchaseTaxWarningShown = false;
 
@@ -3856,554 +3922,419 @@ function generateVariantsTable() {
 
     });
 
-</script>
+</script> -->
 
-// <script>
+<!-- <script>
+    $(document).ready(function() {
 
-//     $(document).ready(function() {
+        let purchaseTaxRate = 0;
 
-//         let purchaseTaxRate = 0;
+        let salesTaxRate = 0;
 
-//         let salesTaxRate = 0;
+        let originalEnteredPrice = 0;
 
-//         let variantInputTimers = {}; // Track debounce per row
 
 
+        // Handle Purchase Tax selection
 
-//         // Get tax rates
+        // $('#purchase_tax').on('change', function() {
 
-//         $('#purchase_tax').on('change', function() {
+        //     const selected = $(this).find(':selected');
 
-//             const selected = $(this).find(':selected');
+        //     purchaseTaxRate = parseFloat(selected.data('rate')) || 0;
 
-//             purchaseTaxRate = parseFloat(selected.data('rate')) || 0;
+        //     updatePurchasePrice();
 
-//         });
+        // });
 
 
 
-//         $('#sales_tax').on('change', function() {
+        // Handle Sales Tax selection
 
-//             const selected = $(this).find(':selected');
+        $('#sales_tax').on('change', function() {
 
-//             salesTaxRate = parseFloat(selected.data('rate')) || 0;
+            const selected = $(this).find(':selected');
 
-//         });
+            salesTaxRate = parseFloat(selected.data('rate')) || 0;
 
+            updateSellingPrice();
 
+        });
 
-//         // Handle feature selection change
 
-//         $('input[name="feature_selection"]').on('change', function() {
 
-//             updateAllVariantRows();
 
-//         });
 
 
 
-//         // Debounced variant price input
+        // Update Purchase Price based on entered value and selected tax
 
-//         $(document).on('input', 'input[name^="variants"][name$="[purchase_price]"]', function() {
+        // function updatePurchasePrice() {
 
-//             const input = $(this);
+        //     // Use the original entered price (before tax)
 
-//             const row = input.closest('tr');
+        //     originalEnteredPrice = parseFloat($('input[name="purchase_price"]').val()) || 0;
 
-//             const rowId = row.index(); // Unique row reference
 
 
+        //     // Set Landing Cost and MRP as entered value
 
-//             const enteredValue = parseFloat(input.val()) || 0;
+        //     $('input[name="landing_cost"]').val(originalEnteredPrice.toFixed(2)).prop('readonly', true);
 
+        //     $('input[name="mrp"]').val(originalEnteredPrice.toFixed(2));
 
 
-//             // Immediately reflect original value in other fields
 
-//             row.find('input[name$="[landing_cost]"]').val(enteredValue);
+        //     // Deduct tax from purchase price field
 
-//             row.find('input[name$="[mrp]"]').val(enteredValue);
+        //     const taxedPrice = originalEnteredPrice * (1 - purchaseTaxRate / 100);
 
-//             row.find('input[name$="[selling_price]"]').val(enteredValue);
+        //     $('input[name="purchase_price"]').val(taxedPrice.toFixed(2));
 
 
 
-//             // Clear any previous timer for this row
+        //     updateSellingPrice(); // Continue chain
 
-//             clearTimeout(variantInputTimers[rowId]);
+        // }
 
 
 
-//             // Set a new debounce timer for tax-adjusted update
+        // Update Selling Price based on MRP and sales tax
 
-//             variantInputTimers[rowId] = setTimeout(() => {
+        // function updateSellingPrice() {
 
-//                 applyTaxAdjustmentToVariantRow(row, enteredValue);
+        //     const mrp = parseFloat($('input[name="mrp"]').val()) || 0;
 
-//             }, 500);
+        //     const sellingPrice = salesTaxRate > 0 ? mrp * (1 + salesTaxRate / 100) : mrp;
 
-//         });
+        //     $('input[name="selling_price"]').val(sellingPrice.toFixed(2));
 
+        //     updateSellingMargin();
 
+        // }
 
-//         function updateAllVariantRows() {
 
-//             $('.variant-table-body tr').each(function() {
 
-//                 const row = $(this);
+        // Update Selling Margin
 
-//                 const landingValue = parseFloat(row.find('input[name$="[landing_cost]"]').val()) || 0;
+        // function updateSellingMargin() {
 
-//                 applyTaxAdjustmentToVariantRow(row, landingValue);
+        //     const sellingPrice = parseFloat($('input[name="selling_price"]').val()) || 0;
 
-//             });
+        //     const purchasePrice = parseFloat($('input[name="purchase_price"]').val()) || 0;
 
-//         }
+        //     const margin = sellingPrice - purchasePrice;
 
+        //     $('input[name="selling_margin"]').val(margin.toFixed(2));
 
+        // }
 
-//         function applyTaxAdjustmentToVariantRow(row, grossPrice) {
 
-//             const taxMode = $('input[name="feature_selection"]:checked').val();
 
-//             let basePrice = grossPrice;
+        // When user enters new purchase price
 
+        $('input[name="purchase_price"]').on('input', function() {
 
+            // Store the latest entered value (before tax deduction)
 
-//             if (taxMode === 'purchase_tax_including' && purchaseTaxRate > 0) {
+            originalEnteredPrice = parseFloat($(this).val()) || 0;
 
-//                 basePrice = +(grossPrice / (1 + purchaseTaxRate / 100)).toFixed(2);
+        });
 
-//             } else if (taxMode === 'sales_tax_including' && salesTaxRate > 0) {
 
-//                 basePrice = +(grossPrice / (1 + salesTaxRate / 100)).toFixed(2);
 
-//             }
+        // Update all when user finishes input (blur)
 
+        // $('input[name="purchase_price"]').on('blur', function() {
 
+        //     updatePurchasePrice();
 
-//             row.find('input[name$="[purchase_price]"]').val(basePrice);
+        // });
 
-//         }
 
-//     });
 
-// </script>
+        // When MRP is manually changed
 
-<script>
+        $('input[name="mrp"]').on('input', function() {
 
-  $(document).ready(function () {
+            updateSellingPrice();
 
-    let purchaseTaxRate = 0;
-
-    let salesTaxRate = 0;
-
-    let originalEnteredPrice = 0;
-
- 
-
-    // Handle Purchase Tax selection
-
-    $('#purchase_tax').on('change', function () {
-
-        const selected = $(this).find(':selected');
-
-        purchaseTaxRate = parseFloat(selected.data('rate')) || 0;
-
-        updatePurchasePrice();
+        });
 
     });
+</script> -->
+<!-- 
+ <script>
+    //     $(document).ready(function() {
 
- 
+    //         // When MRP input is changed in any variant row
 
-    // Handle Sales Tax selection
+    //         $(document).on('input', 'input[name^="variants"][name$="[mrp]"]', function() {
 
-    $('#sales_tax').on('change', function () {
+    //             const input = $(this);
 
-        const selected = $(this).find(':selected');
+    //             const mrpValue = input.val();
 
-        salesTaxRate = parseFloat(selected.data('rate')) || 0;
+    //             const row = input.closest('tr');
 
-        updateSellingPrice();
 
-    });
 
-    
+    //             // Set MRP to selling_price and selling_margin in the same row
 
-    
+    //             row.find('input[name$="[selling_price]"]').val(mrpValue);
 
- 
+    //             row.find('input[name$="[selling_margin]"]').val(mrpValue);
 
-    // Update Purchase Price based on entered value and selected tax
+    //         });
 
-    function updatePurchasePrice() {
+    //     });
 
-        // Use the original entered price (before tax)
+    // 
+</script> -->
 
-        originalEnteredPrice = parseFloat($('input[name="purchase_price"]').val()) || 0;
+<!-- // <script>
+    //     $(document).ready(function () {
 
- 
+    //         let purchaseTaxRate = 0;
 
-        // Set Landing Cost and MRP as entered value
+    //         let salesTaxRate = 0;
 
-        $('input[name="landing_cost"]').val(originalEnteredPrice.toFixed(2)).prop('readonly', true);
+    //         let variantInputTimers = {}; // Track debounce per row
 
-        $('input[name="mrp"]').val(originalEnteredPrice.toFixed(2));
 
- 
 
-        // Deduct tax from purchase price field
+    //         // Get tax rates
 
-        const taxedPrice = originalEnteredPrice * (1 - purchaseTaxRate / 100);
+    //         $('#purchase_tax').on('change', function () {
 
-        $('input[name="purchase_price"]').val(taxedPrice.toFixed(2));
+    //             const selected = $(this).find(':selected');
 
- 
+    //             purchaseTaxRate = parseFloat(selected.data('rate')) || 0;
 
-        updateSellingPrice(); // Continue chain
+    //         });
 
-    }
 
- 
 
-    // Update Selling Price based on MRP and sales tax
+    //         $('#sales_tax').on('change', function () {
 
-    function updateSellingPrice() {
+    //             const selected = $(this).find(':selected');
 
-        const mrp = parseFloat($('input[name="mrp"]').val()) || 0;
+    //             salesTaxRate = parseFloat(selected.data('rate')) || 0;
 
-        const sellingPrice = salesTaxRate > 0 ? mrp * (1 + salesTaxRate / 100) : mrp;
+    //         });
 
-        $('input[name="selling_price"]').val(sellingPrice.toFixed(2));
 
-        updateSellingMargin();
 
-    }
+    //         // Handle feature selection change
 
- 
+    //         $('input[name="feature_selection"]').on('change', function () {
 
-    // Update Selling Margin
+    //             updateAllVariantRows();
 
-    function updateSellingMargin() {
+    //         });
 
-        const sellingPrice = parseFloat($('input[name="selling_price"]').val()) || 0;
 
-        const purchasePrice = parseFloat($('input[name="purchase_price"]').val()) || 0;
 
-        const margin = sellingPrice - purchasePrice;
+    //         // Debounced variant price input
 
-        $('input[name="selling_margin"]').val(margin.toFixed(2));
+    //         $(document).on('input', 'input[name^="variants"][name$="[purchase_price]"]', function () {
 
-    }
+    //             const input = $(this);
 
- 
+    //             const row = input.closest('tr');
 
-    // When user enters new purchase price
+    //             const rowId = row.index(); // Unique row reference
 
-    $('input[name="purchase_price"]').on('input', function () {
+    //             const enteredValue = parseFloat(input.val()) || 0;
 
-        // Store the latest entered value (before tax deduction)
 
-        originalEnteredPrice = parseFloat($(this).val()) || 0;
 
-    });
+    //             row.find('input[name$="[landing_cost]"]').val(enteredValue);
 
- 
+    //             row.find('input[name$="[mrp]"]').val(enteredValue);
 
-    // Update all when user finishes input (blur)
+    //             row.find('input[name$="[selling_price]"]').val(enteredValue);
 
-    $('input[name="purchase_price"]').on('blur', function () {
 
-        updatePurchasePrice();
 
-    });
+    //             clearTimeout(variantInputTimers[rowId]);
 
- 
 
-    // When MRP is manually changed
 
-    $('input[name="mrp"]').on('input', function () {
+    //             variantInputTimers[rowId] = setTimeout(() => {
 
-        updateSellingPrice();
+    //                 applyTaxAdjustmentToVariantRow(row, enteredValue);
 
-    });
+    //                 updateSellingMargin(row);
 
-  });
+    //             }, 500);
 
-</script>
+    //         });
 
-// <script>
 
-//     $(document).ready(function() {
 
-//         // When MRP input is changed in any variant row
+    //         function updateAllVariantRows() {
 
-//         $(document).on('input', 'input[name^="variants"][name$="[mrp]"]', function() {
+    //             $('.variant-table-body tr').each(function () {
 
-//             const input = $(this);
+    //                 const row = $(this);
 
-//             const mrpValue = input.val();
+    //                 const landingValue = parseFloat(row.find('input[name$="[landing_cost]"]').val()) || 0;
 
-//             const row = input.closest('tr');
+    //                 applyTaxAdjustmentToVariantRow(row, landingValue);
 
+    //                 updateSellingMargin(row);
 
+    //             });
 
-//             // Set MRP to selling_price and selling_margin in the same row
+    //         }
 
-//             row.find('input[name$="[selling_price]"]').val(mrpValue);
 
-//             row.find('input[name$="[selling_margin]"]').val(mrpValue);
 
-//         });
+    //         function applyTaxAdjustmentToVariantRow(row, grossPrice) {
 
-//     });
+    //             const taxMode = $('input[name="feature_selection"]:checked').val();
 
-// </script>
+    //             let basePrice = grossPrice;
 
-// <script>
 
-//     $(document).ready(function () {
 
-//         let purchaseTaxRate = 0;
+    //             if (taxMode === 'purchase_tax_including' && purchaseTaxRate > 0) {
 
-//         let salesTaxRate = 0;
+    //                 basePrice = +(grossPrice / (1 + purchaseTaxRate / 100)).toFixed(2);
 
-//         let variantInputTimers = {}; // Track debounce per row
+    //             } else if (taxMode === 'sales_tax_including' && salesTaxRate > 0) {
 
+    //                 basePrice = +(grossPrice / (1 + salesTaxRate / 100)).toFixed(2);
 
+    //             }
 
-//         // Get tax rates
 
-//         $('#purchase_tax').on('change', function () {
 
-//             const selected = $(this).find(':selected');
+    //             row.find('input[name$="[purchase_price]"]').val(basePrice);
 
-//             purchaseTaxRate = parseFloat(selected.data('rate')) || 0;
+    //         }
 
-//         });
 
 
+    //         // MRP input change — auto fill selling price and margin
 
-//         $('#sales_tax').on('change', function () {
+    //         $(document).on('input', 'input[name^="variants"][name$="[mrp]"]', function () {
 
-//             const selected = $(this).find(':selected');
+    //             const input = $(this);
 
-//             salesTaxRate = parseFloat(selected.data('rate')) || 0;
+    //             const mrpValue = parseFloat(input.val()) || 0;
 
-//         });
+    //             const row = input.closest('tr');
 
 
 
-//         // Handle feature selection change
+    //             row.find('input[name$="[selling_price]"]').val(mrpValue);
 
-//         $('input[name="feature_selection"]').on('change', function () {
+    //             row.find('input[name$="[selling_margin]"]').val(mrpValue);
 
-//             updateAllVariantRows();
 
-//         });
 
+    //             enforceSellingPriceRules(row);
 
+    //             updateSellingMargin(row);
 
-//         // Debounced variant price input
+    //         });
 
-//         $(document).on('input', 'input[name^="variants"][name$="[purchase_price]"]', function () {
 
-//             const input = $(this);
 
-//             const row = input.closest('tr');
+    //         // Selling price input validations
 
-//             const rowId = row.index(); // Unique row reference
+    //         $(document).on('input', 'input[name^="variants"][name$="[selling_price]"]', function () {
 
-//             const enteredValue = parseFloat(input.val()) || 0;
+    //             const row = $(this).closest('tr');
 
+    //             enforceSellingPriceRules(row);
 
+    //             updateSellingMargin(row);
 
-//             row.find('input[name$="[landing_cost]"]').val(enteredValue);
+    //         });
 
-//             row.find('input[name$="[mrp]"]').val(enteredValue);
 
-//             row.find('input[name$="[selling_price]"]').val(enteredValue);
 
+    //         // Selling discount input triggers selling price recalculation
 
+    //         $(document).on('input', 'input[name^="variants"][name$="[selling_discount]"]', function () {
 
-//             clearTimeout(variantInputTimers[rowId]);
+    //             const input = $(this);
 
+    //             const discount = parseFloat(input.val()) || 0;
 
+    //             const row = input.closest('tr');
 
-//             variantInputTimers[rowId] = setTimeout(() => {
 
-//                 applyTaxAdjustmentToVariantRow(row, enteredValue);
 
-//                 updateSellingMargin(row);
+    //             const mrp = parseFloat(row.find('input[name$="[mrp]"]').val()) || 0;
 
-//             }, 500);
+    //             let newSellingPrice = mrp - discount;
 
-//         });
+    //             row.find('input[name$="[selling_price]"]').val(newSellingPrice);
 
 
 
-//         function updateAllVariantRows() {
+    //             enforceSellingPriceRules(row);
 
-//             $('.variant-table-body tr').each(function () {
+    //             updateSellingMargin(row);
 
-//                 const row = $(this);
+    //         });
 
-//                 const landingValue = parseFloat(row.find('input[name$="[landing_cost]"]').val()) || 0;
 
-//                 applyTaxAdjustmentToVariantRow(row, landingValue);
 
-//                 updateSellingMargin(row);
+    //         // 🔒 Rule 1 & 2 — Enforce selling price between landing and MRP
 
-//             });
+    //         function enforceSellingPriceRules(row) {
 
-//         }
+    //             const mrp = parseFloat(row.find('input[name$="[mrp]"]').val()) || 0;
 
+    //             const landing = parseFloat(row.find('input[name$="[landing_cost]"]').val()) || 0;
 
+    //             let selling = parseFloat(row.find('input[name$="[selling_price]"]').val()) || 0;
 
-//         function applyTaxAdjustmentToVariantRow(row, grossPrice) {
 
-//             const taxMode = $('input[name="feature_selection"]:checked').val();
 
-//             let basePrice = grossPrice;
+    //             if (selling > mrp) selling = mrp;
 
+    //             if (selling < landing) selling = landing;
 
 
-//             if (taxMode === 'purchase_tax_including' && purchaseTaxRate > 0) {
 
-//                 basePrice = +(grossPrice / (1 + purchaseTaxRate / 100)).toFixed(2);
+    //             row.find('input[name$="[selling_price]"]').val(selling.toFixed(2));
 
-//             } else if (taxMode === 'sales_tax_including' && salesTaxRate > 0) {
+    //         }
 
-//                 basePrice = +(grossPrice / (1 + salesTaxRate / 100)).toFixed(2);
 
-//             }
 
+    //         // 🔄 Rule 4 — Update Selling Margin
 
+    // //       function updateSellingMargin(row) {
 
-//             row.find('input[name$="[purchase_price]"]').val(basePrice);
+    // //     const sellingPrice = parseFloat(row.find('input[name$="[selling_price]"]').val()) || 0;
 
-//         }
+    // //     const purchasePrice = parseFloat(row.find('input[name$="[purchase_price]"]').val()) || 0;
 
 
 
-//         // MRP input change — auto fill selling price and margin
+    // //     // Fix: selling margin should be selling price - purchase price
 
-//         $(document).on('input', 'input[name^="variants"][name$="[mrp]"]', function () {
+    // //     const margin =  purchasePrice;
 
-//             const input = $(this);
+    // //     row.find('input[name$="[selling_margin]"]').val(margin.toFixed(2));
 
-//             const mrpValue = parseFloat(input.val()) || 0;
+    // // }
 
-//             const row = input.closest('tr');
+    //     });
 
-
-
-//             row.find('input[name$="[selling_price]"]').val(mrpValue);
-
-//             row.find('input[name$="[selling_margin]"]').val(mrpValue);
-
-
-
-//             enforceSellingPriceRules(row);
-
-//             updateSellingMargin(row);
-
-//         });
-
-
-
-//         // Selling price input validations
-
-//         $(document).on('input', 'input[name^="variants"][name$="[selling_price]"]', function () {
-
-//             const row = $(this).closest('tr');
-
-//             enforceSellingPriceRules(row);
-
-//             updateSellingMargin(row);
-
-//         });
-
-
-
-//         // Selling discount input triggers selling price recalculation
-
-//         $(document).on('input', 'input[name^="variants"][name$="[selling_discount]"]', function () {
-
-//             const input = $(this);
-
-//             const discount = parseFloat(input.val()) || 0;
-
-//             const row = input.closest('tr');
-
-
-
-//             const mrp = parseFloat(row.find('input[name$="[mrp]"]').val()) || 0;
-
-//             let newSellingPrice = mrp - discount;
-
-//             row.find('input[name$="[selling_price]"]').val(newSellingPrice);
-
-
-
-//             enforceSellingPriceRules(row);
-
-//             updateSellingMargin(row);
-
-//         });
-
-
-
-//         // 🔒 Rule 1 & 2 — Enforce selling price between landing and MRP
-
-//         function enforceSellingPriceRules(row) {
-
-//             const mrp = parseFloat(row.find('input[name$="[mrp]"]').val()) || 0;
-
-//             const landing = parseFloat(row.find('input[name$="[landing_cost]"]').val()) || 0;
-
-//             let selling = parseFloat(row.find('input[name$="[selling_price]"]').val()) || 0;
-
-
-
-//             if (selling > mrp) selling = mrp;
-
-//             if (selling < landing) selling = landing;
-
-
-
-//             row.find('input[name$="[selling_price]"]').val(selling.toFixed(2));
-
-//         }
-
-
-
-//         // 🔄 Rule 4 — Update Selling Margin
-
-// //       function updateSellingMargin(row) {
-
-// //     const sellingPrice = parseFloat(row.find('input[name$="[selling_price]"]').val()) || 0;
-
-// //     const purchasePrice = parseFloat(row.find('input[name$="[purchase_price]"]').val()) || 0;
-
-    
-
-// //     // Fix: selling margin should be selling price - purchase price
-
-// //     const margin =  purchasePrice;
-
-// //     row.find('input[name$="[selling_margin]"]').val(margin.toFixed(2));
-
-// // }
-
-//     });
-
-// </script>
+    // 
+</script> -->
 
 
 
 <script>
-
     $(document).on('keydown', '.option-values', function(e) {
 
         if (e.key === 'Enter') {
@@ -4453,58 +4384,12 @@ function generateVariantsTable() {
         }
 
     });
-
 </script>
 
-// <script>
 
-//     $(document).ready(function() {
-
-//         // Handle Save click in modal
-
-//         $('.modal-footer .btn.btn-primary').on('click', function() {
-
-//             const prefix = $('#barcodePrefix').val().trim();
-
-//             const series = $('#barcodeSeries').val().trim();
-
-//             const length = $('#barcodeLength').val().trim(); // optional, if you need
-
-
-
-//             if (prefix === '' || series === '') {
-
-//                 alert('Please enter both Barcode Prefix and Barcode Series.');
-
-//                 return;
-
-//             }
-
-
-
-
-
-//             const barcode = prefix + series;
-
-
-
-
-
-//             $('input[name="item_code"]').val(barcode);
-
-
-
-//             $('.modal').modal('hide');
-
-//         });
-
-//     });
-
-// </script>
 
 <script>
-
-    $(document).ready(function () {
+    $(document).ready(function() {
 
         const nextItemCode = `{{ $nextItemCode }}`.trim();
 
@@ -4514,7 +4399,7 @@ function generateVariantsTable() {
 
         if (!nextItemCode) {
 
-            $('#autoGenerate').on('change', function () {
+            $('#autoGenerate').on('change', function() {
 
                 if (this.checked) {
 
@@ -4532,7 +4417,7 @@ function generateVariantsTable() {
 
 
 
-        $('.modal-footer .btn.btn-primary').on('click', function () {
+        $('.modal-footer .btn.btn-primary').on('click', function() {
 
             const prefix = $('#barcodePrefix').val().trim();
 
@@ -4565,459 +4450,335 @@ function generateVariantsTable() {
         });
 
     });
-
 </script>
 
 
 
+<!-- Tax Calcualiton Scripts -->
 
 
 <script>
+    let sales_tax = document.getElementById("sales_tax");
+    let purchase_tax = document.getElementById("purchase_tax");
+    let pricing_form = document.getElementById("pricing_detail_form");
 
-    $(document).ready(function () {
+    let purchase_tax_value = null;
+    let sales_tax_value = null;
 
-        function updateSellingPriceFromDiscount() {
 
-            let mrp = parseFloat($('input[name="mrp"]').val()) || 0;
 
-            let discount = parseFloat($('input[name="selling_discount"]').val()) || 0;
+    let purchase_price = document.getElementById("purchase_price");
+    let landing_cost = document.getElementById("landing_cost");
+    let mrp = document.getElementById("mrp");
+    let selling_discount = document.getElementById("selling_discount");
+    let selling_price = document.getElementById("selling_price");
+    let selling_margin = document.getElementById("selling_margin");
 
-            let sellingPrice = mrp - discount;
+    // Global state
+    let purchase_price_value = 0;
+    let landing_cost_value = 0;
+    let mrp_value = 0;
+    let selling_discount_value = 0;
+    let selling_price_value = 0;
+    let selling_margin_value = 0;
 
-            $('input[name="selling_price"]').val(sellingPrice.toFixed(2)).trigger('input');
+    // ✅ Flag: true = use purchase tax, false = use sales tax
+    let usePurchaseTax = false;
 
+    purchase_price.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+            event.preventDefault();
+            full_evaluate_calculations();
         }
-
-
-
-        function validateSellingPrice() {
-
-            let mrp = parseFloat($('input[name="mrp"]').val()) || 0;
-
-            let landingCost = parseFloat($('input[name="landing_cost"]').val()) || 0;
-
-            let sellingPrice = parseFloat($('input[name="selling_price"]').val()) || 0;
-
-
-
-            // Condition 1: Selling price should not exceed MRP
-
-            if (sellingPrice > mrp) {
-
-                sellingPrice = mrp;
-
-                $('input[name="selling_price"]').val(sellingPrice.toFixed(2));
-
-            }
-
-
-
-            // Condition 2: Selling price should not be less than Landing cost
-
-            if (sellingPrice < landingCost) {
-
-                sellingPrice = landingCost;
-
-                $('input[name="selling_price"]').val(sellingPrice.toFixed(2));
-
-            }
-
-        }
-
-
-
-        function updateSellingMargin() {
-
-            let purchasePrice = parseFloat($('input[name="purchase_price"]').val()) || 0;
-
-            let sellingPrice = parseFloat($('input[name="selling_price"]').val()) || 0;
-
-            let margin = sellingPrice - purchasePrice;
-
-            $('input[name="selling_margin"]').val(margin.toFixed(2));
-
-        }
-
-
-
-        // Trigger when discount is entered
-
-        $('input[name="selling_discount"]').on('input', function () {
-
-            updateSellingPriceFromDiscount();
-
-        });
-
-
-
-        // Trigger when any price is changed
-
-        $('input[name="mrp"], input[name="landing_cost"], input[name="selling_price"]').on('input', function () {
-
-            validateSellingPrice();
-
-            updateSellingMargin();
-
-        });
-
-
-
-        // Trigger when purchase price or selling price is changed
-
-        $('input[name="purchase_price"], input[name="selling_price"]').on('input', function () {
-
-            updateSellingMargin();
-
-        });
-
     });
 
-</script>
 
-<script>
-
-    $(document).ready(function () {
-
-        let purchaseTaxRate = 0;
-
-        let salesTaxRate = 0;
-
-        let variantInputTimers = {}; // Track debounce per row
-
-
-
-        // Get tax rates
-
-        $('#purchase_tax').on('change', function () {
-
-            const selected = $(this).find(':selected');
-
-            purchaseTaxRate = parseFloat(selected.data('rate')) || 0;
-
-        });
-
-
-
-        $('#sales_tax').on('change', function () {
-
-            const selected = $(this).find(':selected');
-
-            salesTaxRate = parseFloat(selected.data('rate')) || 0;
-
-        });
-
-
-
-        // Handle feature selection change
-
-        $('input[name="feature_selection"]').on('change', function () {
-
-            updateAllVariantRows();
-
-        });
-
-
-
-        // Debounced variant price input
-
-        $(document).on('input', 'input[name^="variants"][name$="[purchase_price]"]', function () {
-
-            const input = $(this);
-
-            const row = input.closest('tr');
-
-            const rowId = row.index(); // Unique row reference
-
-            const enteredValue = parseFloat(input.val()) || 0;
-
-
-
-            row.find('input[name$="[landing_cost]"]').val(enteredValue);
-
-            row.find('input[name$="[mrp]"]').val(enteredValue);
-
-            row.find('input[name$="[selling_price]"]').val(enteredValue);
-
-
-
-            clearTimeout(variantInputTimers[rowId]);
-
-
-
-            variantInputTimers[rowId] = setTimeout(() => {
-
-                applyTaxAdjustmentToVariantRow(row, enteredValue);
-
-                updateSellingMargin(row);
-
-            }, 500);
-
-        });
-
-
-
-        function updateAllVariantRows() {
-
-            $('.variant-table-body tr').each(function () {
-
-                const row = $(this);
-
-                const landingValue = parseFloat(row.find('input[name$="[landing_cost]"]').val()) || 0;
-
-                applyTaxAdjustmentToVariantRow(row, landingValue);
-
-                updateSellingMargin(row);
-
-            });
-
-        }
-
-
-
-        function applyTaxAdjustmentToVariantRow(row, grossPrice) {
-
-            const taxMode = $('input[name="feature_selection"]:checked').val();
-
-            let basePrice = grossPrice;
-
-
-
-            if (taxMode === 'purchase_tax_including' && purchaseTaxRate > 0) {
-
-                basePrice = +(grossPrice / (1 + purchaseTaxRate / 100)).toFixed(2);
-
-            } else if (taxMode === 'sales_tax_including' && salesTaxRate > 0) {
-
-                basePrice = +(grossPrice / (1 + salesTaxRate / 100)).toFixed(2);
-
-            }
-
-
-
-            row.find('input[name$="[purchase_price]"]').val(basePrice);
-
-        }
-
-
-
-        // MRP input change — auto fill selling price and margin
-
-        $(document).on('input', 'input[name^="variants"][name$="[mrp]"]', function () {
-
-            const input = $(this);
-
-            const mrpValue = parseFloat(input.val()) || 0;
-
-            const row = input.closest('tr');
-
-
-
-            row.find('input[name$="[selling_price]"]').val(mrpValue);
-
-            row.find('input[name$="[selling_margin]"]').val(mrpValue);
-
-
-
-            enforceSellingPriceRules(row);
-
-            updateSellingMargin(row);
-
-        });
-
-
-
-        // Selling price input validations
-
-        $(document).on('input', 'input[name^="variants"][name$="[selling_price]"]', function () {
-
-            const row = $(this).closest('tr');
-
-            enforceSellingPriceRules(row);
-
-            updateSellingMargin(row);
-
-        });
-
-
-
-        // Selling discount input triggers selling price recalculation
-
-        $(document).on('input', 'input[name^="variants"][name$="[selling_discount]"]', function () {
-
-            const input = $(this);
-
-            const discount = parseFloat(input.val()) || 0;
-
-            const row = input.closest('tr');
-
-
-
-            const mrp = parseFloat(row.find('input[name$="[mrp]"]').val()) || 0;
-
-            let newSellingPrice = mrp - discount;
-
-            row.find('input[name$="[selling_price]"]').val(newSellingPrice);
-
-
-
-            enforceSellingPriceRules(row);
-
-            updateSellingMargin(row);
-
-        });
-
-
-
-        // 🔒 Rule 1 & 2 — Enforce selling price between landing and MRP
-
-        function enforceSellingPriceRules(row) {
-
-            const mrp = parseFloat(row.find('input[name$="[mrp]"]').val()) || 0;
-
-            const landing = parseFloat(row.find('input[name$="[landing_cost]"]').val()) || 0;
-
-            let selling = parseFloat(row.find('input[name$="[selling_price]"]').val()) || 0;
-
-
-
-            if (selling > mrp) selling = mrp;
-
-            if (selling < landing) selling = landing;
-
-
-
-            row.find('input[name$="[selling_price]"]').val(selling.toFixed(2));
-
-        }
-
-
-
-        // 🔄 Rule 4 — Update Selling Margin
-
-      function updateSellingMargin(row) {
-
-    const sellingPrice = parseFloat(row.find('input[name$="[selling_price]"]').val()) || 0;
-
-    const purchasePrice = parseFloat(row.find('input[name$="[purchase_price]"]').val()) || 0;
-
-    
-
-    // Fix: selling margin should be selling price - purchase price
-
-    const margin = sellingPrice - purchasePrice;
-
-    row.find('input[name$="[selling_margin]"]').val(margin.toFixed(2));
-
-}
-
+    // Sales tax change → store value + set flag
+    sales_tax.addEventListener("change", function() {
+        sales_tax_value = parseFloat(this.value) || 0;
+        usePurchaseTax = false;
+        full_evaluate_calculations();
     });
 
-</script>
+    purchase_tax.addEventListener("change", () => {
+        let selectedOption = purchase_tax.options[purchase_tax.selectedIndex];
+        purchase_tax_value = selectedOption.dataset.rate;
+        // console.log(purchase_tax_value);
+        usePurchaseTax = true;
+        full_evaluate_calculations();
+    });
+
+
+
+    pricing_form.addEventListener("submit", function(e) {
+        e.preventDefault(); // prevent page reload
+
+        // get purchase tax if used
+        // let selectedOption = purchase_tax.options[purchase_tax.selectedIndex];
+        // purchase_tax_value = parseFloat(selectedOption.dataset.rate) || 0;
+
+        // calculate now
+        full_evaluate_calculations();
+    });
+
+
+    function full_evaluate_calculations() {
+
+        // if (mrp_value != landing_cost_value || selling_discount_value != 0) {
+        //   return;
+
+        // }
+
+        console.log("full_evaluate_calculations");
+
+
+        if (usePurchaseTax && purchase_tax_value == null) {
+            alert("Please select purchase tax");
+            return;
+        } else if (!usePurchaseTax && sales_tax_value == null) {
+            alert("Please select sales tax");
+            return;
+        }
+
+
+        // 1. Purchase price
+        purchase_price_value = parseFloat(purchase_price.value) || 0;
+
+        // 2. Landing cost = purchase price + tax (based on flag)
+        if (usePurchaseTax) {
+            landing_cost_value = purchase_price_value;
+            purchase_price_value = landing_cost_value - (landing_cost_value * purchase_tax_value / 100);
+        } else {
+            landing_cost_value = purchase_price_value + (purchase_price_value * sales_tax_value / 100);
+        }
 
 
 
 
+        // 3. MRP (default to landing cost unless user overrides)
+        mrp_value = landing_cost_value;
+        // mrp_value = landing_cost_value;
 
 
 
+        // 4. Discount
+        selling_discount_value = parseFloat(selling_discount.value) || 0;
 
+        // 5. Selling price = MRP - discount
+        selling_price_value = mrp_value - selling_discount_value;
 
+        // 6. Margin = Selling price - Landing cost
+        selling_margin_value = selling_price_value - landing_cost_value;
 
+        console.log(`
+  FLAG usePurchaseTax: ${usePurchaseTax}
+  purchase_price_value: ${purchase_price_value}
+  landing_cost_value: ${landing_cost_value}
+  mrp_value: ${mrp_value}
+  selling_discount_value: ${selling_discount_value}
+  selling_price_value: ${selling_price_value}
+  selling_margin_value: ${selling_margin_value}
+`);
 
-<script>
+        update_changes();
+        mrp.addEventListener("input", step2);
+        selling_discount.addEventListener("input", step2);
 
-$(document).ready(function () {
-
-    function calculateTaxAndUpdate() {
-
-        const purchasePrice = parseFloat($('#purchase_price').val()) || 0;
-
-
-
-        // Get selected sales tax value
-
-        const selectedTaxText = $('#sales_tax option:selected').text();
-
-        const taxMatch = selectedTaxText.match(/(\d+(\.\d+)?)%/);
-
-        const taxRate = taxMatch ? parseFloat(taxMatch[1]) : 0;
-
-
-
-        // Calculate tax amount
-
-        const taxAmount = (purchasePrice * taxRate) / 100;
-
-        const landingCost = purchasePrice + taxAmount;
-
-
-
-        // Update fields
-
-        $('#landing_cost').val(landingCost.toFixed(2));
-
-        $('#mrp').val(landingCost.toFixed(2));
 
     }
 
 
 
-    // Trigger on purchase price change
+    function evaluate_calculations() {
 
-    $('#purchase_price').on('input', function () {
+        if (mrp_value != landing_cost_value || selling_discount_value != 0) {
+            return;
 
-        calculateTaxAndUpdate();
+        }
 
+        if (usePurchaseTax && purchase_tax_value == null) {
+            alert("Please select purchase tax");
+            return;
+        } else if (!usePurchaseTax && sales_tax_value == null) {
+            alert("Please select sales tax");
+            return;
+        }
+
+
+        // 1. Purchase price
+        purchase_price_value = parseFloat(purchase_price.value) || 0;
+
+        // 2. Landing cost = purchase price + tax (based on flag)
+        if (usePurchaseTax) {
+            landing_cost_value = purchase_price_value;
+            purchase_price_value = landing_cost_value - (landing_cost_value * purchase_tax_value / 100);
+        } else {
+            landing_cost_value = purchase_price_value + (purchase_price_value * sales_tax_value / 100);
+        }
+
+        step2();
+    }
+
+
+    function step2() {
+        // 3. MRP (default to landing cost unless user overrides)
+        mrp_value = parseFloat(mrp.value) || landing_cost_value;
+        // mrp_value = landing_cost_value;
+        console.log("step 2");
+
+
+        step3();
+    }
+
+    function step3() {
+        // 4. Discount
+        selling_discount_value = parseFloat(selling_discount.value) || 0;
+
+        // 5. Selling price = MRP - discount
+        selling_price_value = mrp_value - selling_discount_value;
+
+        // 6. Margin = Selling price - Landing cost
+        selling_margin_value = selling_price_value - landing_cost_value;
+
+        console.log(`
+      FLAG usePurchaseTax: ${usePurchaseTax}
+      purchase_price_value: ${purchase_price_value}
+      landing_cost_value: ${landing_cost_value}
+      mrp_value: ${mrp_value}
+      selling_discount_value: ${selling_discount_value}
+      selling_price_value: ${selling_price_value}
+      selling_margin_value: ${selling_margin_value}
+    `);
+
+        update_changes();
+    }
+
+    mrp.addEventListener("input", step2);
+    selling_discount.addEventListener("input", step2);
+
+    function update_changes() {
+        purchase_price.value = purchase_price_value.toFixed(2);
+        landing_cost.value = landing_cost_value.toFixed(2);
+        mrp.value = mrp_value;
+        selling_price.value = selling_price_value;
+        selling_margin.value = selling_margin_value;
+    }
+</script>
+
+
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const purchaseTax = document.getElementById("purchase_tax_including");
+        const salesTax = document.getElementById("sales_tax_including");
+
+        if (purchaseTax) {
+            purchaseTax.addEventListener("change", function() {
+
+
+                if (this.checked) {
+
+                    if (salesTax) {
+                        salesTax.checked = false;
+                        // Fire change event so its listeners also run
+                        salesTax.dispatchEvent(new Event("change"));
+                        document.getElementById("sales_tax").disabled = true;
+                        document.getElementById("purchase_tax").disabled = false;
+                        usePurchaseTax = true;
+
+                    }
+                }
+            });
+        }
+
+        if (salesTax) {
+            salesTax.addEventListener("change", function() {
+
+
+                if (this.checked) {
+
+                    if (purchaseTax) {
+                        purchaseTax.checked = false;
+                        // Fire change event so its listeners also run
+                        purchaseTax.dispatchEvent(new Event("change"));
+
+                        document.getElementById("sales_tax").disabled = false;
+                        document.getElementById("purchase_tax").disabled = true;
+                        usePurchaseTax = false;
+                    }
+                }
+            });
+        }
+    });
+</script>
+
+
+
+
+<!-- Varient Calculations -->
+
+
+
+
+
+<!-- Tagify Script -->
+
+<script>
+    document.querySelector(".option_value_input").addEventListener("input", function() {
+        console.log(this.value);
+        document.querySelector(".option-values").value = this.value;
+        generateVariantsTable();
+    })
+
+    const input = document.querySelector('.option_value_input');
+    const tagify_0 = new Tagify(input, {
+        delimiters: ",",
+        whitelist: [],
+        dropdown: {
+            enabled: 0
+        }
+    });
+
+    
+    tagify_0.on('add', (e) => {
+        // Get all current tags
+        const allTags = tagify_0.value.map(tag => tag.value);
+        
+        // Join them with commas
+        const tagsString = allTags.join(',');
+
+        // console.log('All tags:', tagsString);
+        document.getElementById("option_values_input").value = tagsString;
+        generateVariantsTable();
     });
 
 
 
-    // Trigger on sales tax change
+    // variant-block
 
-    $('#sales_tax').on('change', function () {
+    // document.querySelector('.delete-variant').addEventListener('click', function(e) {
 
-        calculateTaxAndUpdate();
+    //     if (e.target.closest('.variant-block')) {
 
-    });
+    //         const row = e.target.closest('.variant-block');
 
-});
+    //         if (row) row.remove();
 
+    //     }
 
+    // });
 
-
-
-
-
-
-
-
-
-document.addEventListener("DOMContentLoaded", function () {
-  const checkbox = document.getElementById("purchase_tax_including");
-
-  if (checkbox) {
-    checkbox.addEventListener("change", function () {
-      if (this.checked) {
-        console.log("Tax is included ✅");
-        // 👉 Do something when checked
-      } else {
-        console.log("Tax is not included ❌");
-        // 👉 Do something when unchecked
-      }
-    });
-  }
-});
 
 
 </script>
 
 
 
- 
+
 
 
 
 
 
 </html>
-
