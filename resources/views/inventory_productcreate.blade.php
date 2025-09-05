@@ -241,6 +241,17 @@
             z-index: -1;
 
         }
+
+        input::-webkit-outer-spin-button,
+        input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        /* For Firefox */
+        input[type=number] {
+            -moz-appearance: textfield;
+        }
     </style>
 
 </head>
@@ -1143,7 +1154,7 @@
 
 
 
-                                                
+
 
                                                 <!-- <div class="col-md-9">-->
 
@@ -1673,7 +1684,7 @@
 
         }
 
-        
+
         let current_varient_index = 1;
 
         document.getElementById("addNewVariant").addEventListener("click", function() {
@@ -1683,7 +1694,7 @@
             newDiv.className = "row mb-3 border py-2 pe-2 me-1 variant-block";
             newDiv.dataset.index = current_varient_index;
 
-            let variant_innerhtml=`
+            let variant_innerhtml = `
 
                 <div class="col-md-11">
 
@@ -1734,7 +1745,7 @@
 
             newDiv.innerHTML = variant_innerhtml;
 
-            
+
 
             document.querySelector('.varient_form_container').appendChild(newDiv);
 
@@ -1787,12 +1798,12 @@
             });
 
 
-           
-            
+
+
         })
 
-        
-        
+
+
 
 
         // document.querySelector(`#option_value_input_${current_varient_index}`).addEventListener("input", function() {
@@ -1801,7 +1812,7 @@
         //     generateVariantsTable();
         // })
 
-        
+
 
 
 
@@ -2968,7 +2979,7 @@
 
     }
 </script>
-
+<!-- 
 <script>
     function getCombinations(arr) {
 
@@ -3172,6 +3183,422 @@
 
         }, 50);
 
+    });
+</script>
+ -->
+
+<script>
+    let usePurchaseTax = false;
+
+    /**
+     * Cross-product helper (unchanged)
+     */
+    function getCombinations(arr) {
+        return arr.reduce((acc, val) => {
+            const result = [];
+            acc.forEach(a => {
+                val.forEach(v => result.push([...a, v]));
+            });
+            return result;
+        }, [
+            []
+        ]);
+    }
+
+
+    function calculateRow(newRow) { // marked
+
+        let variant_purchase_price = newRow.querySelector(".varient_purchase_price");
+        let variant_landing_cost = newRow.querySelector(".varient_landing_cost");
+        let variant_mrp = newRow.querySelector(".varient_mrp");
+        let variant_selling_discount = newRow.querySelector(".varient_selling_discount");
+        let variant_selling_price = newRow.querySelector(".varient_selling_price");
+        let variant_selling_margin = newRow.querySelector(".varient_membership_margin");
+
+        // Global state (scoped per row now)
+        let variant_purchase_price_value = 0;
+        let variant_landing_cost_value = 0;
+        let variant_mrp_value = 0;
+        let variant_selling_discount_value = 0;
+        let variant_selling_price_value = 0;
+        let variant_selling_margin_value = 0;
+
+        // ✅ Purchase price keydown trigger
+        variant_purchase_price.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                full_evaluate_calculations();
+            }
+        });
+
+        // Sales tax change → store value + set flag
+        sales_tax.addEventListener("change", function() {
+            sales_tax_value = parseFloat(this.value) || 0;
+            usePurchaseTax = false;
+            full_evaluate_calculations();
+        });
+
+        purchase_tax.addEventListener("change", () => {
+            let selectedOption = purchase_tax.options[purchase_tax.selectedIndex];
+            purchase_tax_value = parseFloat(selectedOption.dataset.rate) || 0;
+            usePurchaseTax = true;
+            full_evaluate_calculations();
+        });
+
+
+
+        function full_evaluate_calculations() {
+            if (usePurchaseTax && purchase_tax_value == null) {
+                alert("Please select purchase tax");
+                return;
+            } else if (!usePurchaseTax && sales_tax_value == null) {
+                alert("Please select sales tax");
+                return;
+            }
+
+            // 1. Purchase price
+            variant_purchase_price_value = parseFloat(variant_purchase_price.value) || 0;
+
+            // 2. Landing cost = purchase price + tax (based on flag)
+            if (usePurchaseTax) {
+                variant_landing_cost_value = variant_purchase_price_value;
+                variant_purchase_price_value =
+                    variant_landing_cost_value - (variant_landing_cost_value * purchase_tax_value / 100);
+            } else {
+                variant_landing_cost_value =
+                    variant_purchase_price_value + (variant_purchase_price_value * sales_tax_value / 100);
+            }
+
+            // 3. MRP (default to landing cost unless user overrides)
+            variant_mrp_value = variant_landing_cost_value;
+
+            // 4. Discount
+            variant_selling_discount_value = parseFloat(variant_selling_discount.value) || 0;
+
+            // 5. Selling price = MRP - discount
+            variant_selling_price_value = variant_mrp_value - variant_selling_discount_value;
+
+            // 6. Margin = Selling price - Landing cost
+            variant_selling_margin_value = variant_selling_price_value - variant_landing_cost_value;
+
+            console.log(`
+FLAG usePurchaseTax: ${usePurchaseTax}
+variant_purchase_price_value: ${variant_purchase_price_value}
+variant_landing_cost_value: ${variant_landing_cost_value}
+variant_mrp_value: ${variant_mrp_value}
+variant_selling_discount_value: ${variant_selling_discount_value}
+variant_selling_price_value: ${variant_selling_price_value}
+variant_selling_margin_value: ${variant_selling_margin_value}
+    `);
+
+            update_changes();
+
+            variant_mrp.addEventListener("input", step2);
+            variant_selling_discount.addEventListener("input", step2);
+        }
+
+        function evaluate_calculations() {
+            if (variant_mrp_value != variant_landing_cost_value || variant_selling_discount_value != 0) {
+                return;
+            }
+
+            if (usePurchaseTax && purchase_tax_value == null) {
+                alert("Please select purchase tax");
+                return;
+            } else if (!usePurchaseTax && sales_tax_value == null) {
+                alert("Please select sales tax");
+                return;
+            }
+
+            // 1. Purchase price
+            variant_purchase_price_value = parseFloat(variant_purchase_price.value) || 0;
+
+            // 2. Landing cost = purchase price + tax (based on flag)
+            if (usePurchaseTax) {
+                variant_landing_cost_value = variant_purchase_price_value;
+                variant_purchase_price_value =
+                    variant_landing_cost_value - (variant_landing_cost_value * purchase_tax_value / 100);
+            } else {
+                variant_landing_cost_value =
+                    variant_purchase_price_value + (variant_purchase_price_value * sales_tax_value / 100);
+            }
+
+            step2();
+        }
+
+        function step2() {
+            // 3. MRP (default to landing cost unless user overrides)
+            variant_mrp_value = parseFloat(variant_mrp.value) || variant_landing_cost_value;
+            console.log("step 2");
+
+            step3();
+        }
+
+        function step3() {
+            // 4. Discount
+            variant_selling_discount_value = parseFloat(variant_selling_discount.value) || 0;
+
+            // 5. Selling price = MRP - discount
+            variant_selling_price_value = variant_mrp_value - variant_selling_discount_value;
+
+            // 6. Margin = Selling price - Landing cost
+            variant_selling_margin_value = variant_selling_price_value - variant_landing_cost_value;
+
+            console.log(`
+                FLAG usePurchaseTax: ${usePurchaseTax}
+                variant_purchase_price_value: ${variant_purchase_price_value}
+                variant_landing_cost_value: ${variant_landing_cost_value}
+                variant_mrp_value: ${variant_mrp_value}
+                variant_selling_discount_value: ${variant_selling_discount_value}
+                variant_selling_price_value: ${variant_selling_price_value}
+                variant_selling_margin_value: ${variant_selling_margin_value}
+            `);
+
+            update_changes();
+        }
+
+        variant_mrp.addEventListener("input", step2);
+        variant_selling_discount.addEventListener("input", step2);
+
+        function update_changes() {
+            variant_purchase_price.value = variant_purchase_price_value.toFixed(2);
+            variant_landing_cost.value = variant_landing_cost_value.toFixed(2);
+            variant_mrp.value = variant_mrp_value;
+            variant_selling_price.value = variant_selling_price_value;
+            variant_selling_margin.value = variant_selling_margin_value;
+        }
+    }
+
+
+
+    /**
+     * Recalculate all variant rows on the page
+     */
+    // function recalcAllVariantRows() {
+    //     document.querySelectorAll('.variant-table-body tr').forEach(row => {
+    //         calculateRow(row);
+    //     });
+    // }
+
+    /**
+     * Generate variants table.
+     * - preserves previously entered values (keyed by variant label like "Red / M")
+     * - gives each input a stable ID using the row index
+     * - wires per-row calculation listeners
+     */
+    function generateVariantsTable() {
+        const optionNames = document.querySelectorAll('.option-name');
+        const optionValues = document.querySelectorAll('.option-values');
+        const variantsTableBody = document.querySelector('.variant-table-body');
+
+        if (!variantsTableBody) return;
+
+        // build option groups
+        let optionGroups = [];
+        optionValues.forEach((input, i) => {
+            const values = input.value.split(',').map(v => v.trim()).filter(Boolean);
+            const name = (optionNames[i] && optionNames[i].value.trim()) || `Option${i + 1}`;
+            if (values.length > 0) {
+                optionGroups.push(values.map(value => ({
+                    name,
+                    value
+                })));
+            }
+        });
+
+        if (optionGroups.length === 0) {
+            // nothing to do — clear table
+            variantsTableBody.innerHTML = '';
+            return;
+        }
+
+        // preserve existing values keyed by the variant label (not by index)
+        const existingValues = {};
+        variantsTableBody.querySelectorAll('tr').forEach(row => {
+            const variantInput = row.querySelector('input[name*="[variant]"]');
+            if (!variantInput) return;
+            const key = (variantInput.value || '').trim();
+            if (!key) return;
+            existingValues[key] = existingValues[key] || {};
+            row.querySelectorAll('input').forEach(input => {
+                const nameAttr = input.getAttribute('name') || '';
+                const m = nameAttr.match(/variants\[\d+\]\[([^\]]+)\]/);
+                const field = m ? m[1] : null;
+                if (field) {
+                    existingValues[key][field] = input.value;
+                }
+            });
+        });
+
+        // clear and rebuild
+        variantsTableBody.innerHTML = '';
+
+        const combinations = getCombinations(optionGroups);
+        const baseItemCode = (document.querySelector('input[name="item_code"]') || {}).value || '';
+
+        combinations.forEach((combo, index) => {
+            const variantLabel = combo.map(c => c.value).join(' / ');
+            const saved = existingValues[variantLabel] || {};
+
+            // auto-increment item code if base matches prefix+number
+            let fullItemCode = baseItemCode;
+            const match = baseItemCode.match(/^([a-zA-Z]*)(\d+)$/);
+            if (match) {
+                const prefix = match[1];
+                const baseNumber = parseInt(match[2], 10);
+                const totalDigits = match[2].length;
+                const newNumber = (baseNumber + index).toString().padStart(totalDigits, '0');
+                fullItemCode = prefix + newNumber;
+            }
+            //marked
+            // construct row HTML (no duplicate names) - stable field names
+            const rowHtml = `
+            <tr id="variant-row-${index}">
+                <td>
+                    <input type="text" class="form-control" 
+                           name="variants[${index}][variant]" 
+                           value="${variantLabel}" readonly>
+                </td>
+
+                <td>
+                    <input type="text" id="item_code_${index}" class="form-control varientitemcode"
+                           name="variants[${index}][item_code]"
+                           value="${escapeHtml(saved['item_code'] || fullItemCode)}"
+                           placeholder="Item code">
+                </td>
+
+                <td>
+                    <input type="number" id="purchase_price_${index}" class="form-control varient_purchase_price"
+                           name="variants[${index}][purchase_price]"
+                           value="${escapeHtml(saved['purchase_price'] || '')}"
+                           placeholder="0">
+                </td>
+
+                <td>
+                    <input type="number" id="landing_cost_${index}" class="form-control varient_landing_cost"
+                           name="variants[${index}][landing_cost]"
+                           value="${escapeHtml(saved['landing_cost'] || '')}"
+                           placeholder="0">
+                </td>
+
+                <td>
+                    <input type="number" id="mrp_${index}" class="form-control varient_mrp"
+                           name="variants[${index}][mrp]"
+                           value="${escapeHtml(saved['mrp'] || '')}"
+                           placeholder="0.00">
+                </td>
+
+                <td>
+                    <div class="input-group">
+                        <span class="input-group-text">₹</span>
+                        <input type="number" id="selling_discount_${index}" class="form-control varient_selling_discount"
+                               name="variants[${index}][selling_discount]"
+                               value="${escapeHtml(saved['selling_discount'] || '')}"
+                               placeholder="0.00">
+                    </div>
+                </td>
+
+                <td>
+                    <input type="number" id="selling_price_${index}" class="form-control varient_selling_price"
+                           name="variants[${index}][selling_price]"
+                           value="${escapeHtml(saved['selling_price'] || '')}"
+                           placeholder="0.00">
+                </td>
+
+                <td>
+                    <div class="input-group">
+                        <span class="input-group-text">₹</span>
+                        <input type="number" id="membership_margin_${index}" class="form-control varient_membership_margin"
+                               name="variants[${index}][membership_margin]"
+                               value="${escapeHtml(saved['membership_margin'] || '')}"
+                               placeholder="0.00">
+                    </div>
+                </td>
+
+                <td>
+                    <input type="number" id="min_qty_${index}" class="form-control varient_min_qty"
+                           name="variants[${index}][]"
+                           value="${escapeHtml(saved['min_qty'] || '')}"
+                           placeholder="0">
+                </td>
+
+                <td>
+                    <input type="number" id="opening_qty_${index}" class="form-control varient_opening_qty"
+                           name="variants[${index}][opening_qty]"
+                           value="${escapeHtml(saved['opening_qty'] || '')}"
+                           placeholder="0">
+                </td>
+
+                <td>
+                    <input type="number" id="membership_margin_${index}" class="form-control varient_membership_margin"
+                           name="variants[${index}][membership_margin]"
+                           value="${escapeHtml(saved['membership_margin'] || '')}"
+                           placeholder="0">
+                </td>
+
+                
+            </tr>
+        `;
+
+
+
+            variantsTableBody.insertAdjacentHTML('beforeend', rowHtml);
+
+            // attach listeners to this new row so row-level calculations run when user types
+            const newRow = document.getElementById(`variant-row-${index}`);
+            calculateRow(newRow);
+
+        });
+    }
+
+    /**
+     * Small helper to avoid XSS when injecting earlier-saved strings back into HTML
+     * (we only used it for values restored from existing inputs — defensive)
+     */
+    function escapeHtml(str) {
+        if (str === null || str === undefined) return '';
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;');
+    }
+
+    /* -------------------- event wiring -------------------- */
+
+    // when options change, regenerate variants (preserves row data)
+    document.addEventListener('input', function(e) {
+        if (e.target.classList.contains('option-name') || e.target.classList.contains('option-values')) {
+            // regenerate table — existing inputs are preserved
+            generateVariantsTable();
+        }
+    });
+
+    // When the form is submitted, ensure rows exist and then submit
+    const form = document.querySelector('form');
+    if (form) {
+        form.addEventListener('submit', function(ev) {
+            ev.preventDefault();
+            generateVariantsTable();
+            // short delay so DOM updates; then actual submit
+            setTimeout(() => this.submit(), 50);
+        });
+    }
+
+    // when tax dropdowns change, recalc all rows
+    const salesEl = document.getElementById('sales_tax');
+    const purchaseEl = document.getElementById('purchase_tax');
+
+    // also expose recalc function for debugging if needed
+    window.generateVariantsTable = generateVariantsTable;
+
+    /* --- Generate initially if options already present on page load --- */
+    document.addEventListener('DOMContentLoaded', () => {
+        // small safety: only run if option fields exist
+        if (document.querySelectorAll('.option-values').length > 0) {
+            generateVariantsTable();
+        }
     });
 </script>
 
@@ -4483,7 +4910,7 @@
     let selling_margin_value = 0;
 
     // ✅ Flag: true = use purchase tax, false = use sales tax
-    let usePurchaseTax = false;
+
 
     purchase_price.addEventListener("keydown", (event) => {
         if (event.key === "Enter") {
@@ -4667,6 +5094,158 @@
 
 
 
+<!-- <script>
+    let sales_tax = document.getElementById("sales_tax");
+    let purchase_tax = document.getElementById("purchase_tax");
+    let pricing_form = document.getElementById("pricing_detail_form");
+
+    let purchase_tax_value = null;
+    let sales_tax_value = null;
+
+    let purchase_price = document.getElementById("purchase_price");
+    let landing_cost = document.getElementById("landing_cost");
+    let mrp = document.getElementById("mrp");
+    let selling_discount = document.getElementById("selling_discount");
+    let selling_price = document.getElementById("selling_price");
+    let selling_margin = document.getElementById("selling_margin");
+
+    // Global state
+    let purchase_price_value = 0;
+    let landing_cost_value = 0;
+    let mrp_value = 0;
+    let selling_discount_value = 0;
+    let selling_price_value = 0;
+    let selling_margin_value = 0;
+
+    // ✅ Flag: true = use purchase tax, false = use sales tax
+    let usePurchaseTax = false;
+
+    purchase_price.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+            event.preventDefault();
+            full_evaluate_calculations();
+        }
+    });
+
+    // Sales tax change → store value + set flag
+    sales_tax.addEventListener("change", function() {
+        sales_tax_value = parseFloat(this.value) || 0;
+        usePurchaseTax = false;
+        full_evaluate_calculations();
+    });
+
+    purchase_tax.addEventListener("change", () => {
+        let selectedOption = purchase_tax.options[purchase_tax.selectedIndex];
+        purchase_tax_value = parseFloat(selectedOption.dataset.rate) || 0;
+        usePurchaseTax = true;
+        full_evaluate_calculations();
+    });
+
+    pricing_form.addEventListener("submit", function(e) {
+        e.preventDefault(); // prevent page reload
+        full_evaluate_calculations();
+    });
+
+    function full_evaluate_calculations() {
+        console.log("full_evaluate_calculations");
+
+        if (usePurchaseTax && purchase_tax_value == null) {
+            alert("Please select purchase tax");
+            return;
+        } else if (!usePurchaseTax && sales_tax_value == null) {
+            alert("Please select sales tax");
+            return;
+        }
+
+        // 1. Purchase price
+        purchase_price_value = parseFloat(purchase_price.value) || 0;
+
+        // 2. Landing cost = purchase price + tax (based on flag)
+        if (usePurchaseTax) {
+            landing_cost_value = purchase_price_value;
+            purchase_price_value =
+                landing_cost_value / (1 + purchase_tax_value / 100);
+        } else {
+            landing_cost_value =
+                purchase_price_value * (1 + sales_tax_value / 100);
+        }
+
+        // 3. MRP (if user typed, keep it — otherwise use landing cost)
+        let typedMrp = parseFloat(mrp.value);
+        if (!isNaN(typedMrp) && typedMrp > 0) {
+            mrp_value = typedMrp;
+        } else {
+            mrp_value = landing_cost_value;
+        }
+
+        // 4. Discount
+        selling_discount_value = parseFloat(selling_discount.value) || 0;
+
+        // 5. Selling price = MRP - discount
+        selling_price_value = mrp_value - selling_discount_value;
+
+        // 6. Margin = Selling price - Landing cost
+        selling_margin_value = selling_price_value - landing_cost_value;
+
+        console.log(`
+  FLAG usePurchaseTax: ${usePurchaseTax}
+  purchase_price_value: ${purchase_price_value}
+  landing_cost_value: ${landing_cost_value}
+  mrp_value: ${mrp_value}
+  selling_discount_value: ${selling_discount_value}
+  selling_price_value: ${selling_price_value}
+  selling_margin_value: ${selling_margin_value}
+`);
+
+        update_changes();
+    }
+
+    function step2() {
+        // 3. MRP (default to landing cost unless user overrides)
+        mrp_value = parseFloat(mrp.value) || landing_cost_value;
+        console.log("step 2");
+        step3();
+    }
+
+    function step3() {
+        // 4. Discount
+        selling_discount_value = parseFloat(selling_discount.value) || 0;
+
+        // 5. Selling price = MRP - discount
+        selling_price_value = mrp_value - selling_discount_value;
+
+        // 6. Margin = Selling price - Landing cost
+        selling_margin_value = selling_price_value - landing_cost_value;
+
+        console.log(`
+      FLAG usePurchaseTax: ${usePurchaseTax}
+      purchase_price_value: ${purchase_price_value}
+      landing_cost_value: ${landing_cost_value}
+      mrp_value: ${mrp_value}
+      selling_discount_value: ${selling_discount_value}
+      selling_price_value: ${selling_price_value}
+      selling_margin_value: ${selling_margin_value}
+    `);
+
+        update_changes();
+    }
+
+    // Keep MRP and discount editable afterwards
+    mrp.addEventListener("input", step2);
+    selling_discount.addEventListener("input", step2);
+
+    function update_changes() {
+        purchase_price.value = purchase_price_value.toFixed(2);
+        landing_cost.value = landing_cost_value.toFixed(2);
+        mrp.value = mrp_value.toFixed(2);
+        selling_price.value = selling_price_value.toFixed(2);
+        selling_margin.value = selling_margin_value.toFixed(2);
+    }
+</script> -->
+
+
+
+
 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
@@ -4740,18 +5319,35 @@
         }
     });
 
-    
-    tagify_0.on('add', (e) => {
+
+    // tagify_0.on('add', (e) => {
+    //     // Get all current tags
+    //     const allTags = tagify_0.value.map(tag => tag.value);
+
+    //     // Join them with commas
+    //     const tagsString = allTags.join(',');
+
+    //     // console.log('All tags:', tagsString);
+    //     document.getElementById("option_values_input").value = tagsString;
+    //     generateVariantsTable();
+    // });
+
+    tagify_0.on('change', () => {
         // Get all current tags
         const allTags = tagify_0.value.map(tag => tag.value);
-        
+
         // Join them with commas
         const tagsString = allTags.join(',');
 
-        // console.log('All tags:', tagsString);
+        // Update hidden input
         document.getElementById("option_values_input").value = tagsString;
+
+        // Rebuild variants
         generateVariantsTable();
     });
+
+
+
 
 
 
@@ -4768,9 +5364,6 @@
     //     }
 
     // });
-
-
-
 </script>
 
 
