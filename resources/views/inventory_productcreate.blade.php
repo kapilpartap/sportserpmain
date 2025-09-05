@@ -248,9 +248,42 @@
             margin: 0;
         }
 
+        .tagify__tag {
+            --tag-bg: red !important;
+            --tag-text-color: white !important;
+            /* so text is visible */
+        }
+
+
         /* For Firefox */
         input[type=number] {
             -moz-appearance: textfield;
+        }
+
+
+        /* Full red tag including the remove button */
+        .tagify__tag {
+            background-color: #1F95D3 !important;
+            color: white !important;
+            border: none !important;
+            border-radius: 4px;
+        }
+
+        /* Make the inner div also red */
+        .tagify__tag>div {
+            background-color: #1F95D3 !important;
+            color: white !important;
+        }
+
+        .tagify__tag>div::before {
+            box-shadow: none !important;
+        }
+
+        /* Remove button inside tag */
+        .tagify__tag__removeBtn {
+            color: white !important;
+            background: rgba(0, 0, 0, 0.201) !important;
+            border-left: 1px solid rgba(255, 255, 255, 0.3);
         }
     </style>
 
@@ -3343,22 +3376,25 @@ variant_selling_margin_value: ${variant_selling_margin_value}
 
             // 6. Margin = Selling price - Landing cost
             variant_selling_margin_value = variant_selling_price_value - variant_landing_cost_value;
+            // if (variant_landing_cost_value > variant_selling_price_value) {
+            //     alert("Landing cost smaller then selling price")
+            // }
 
-            console.log(`
-                FLAG usePurchaseTax: ${usePurchaseTax}
-                variant_purchase_price_value: ${variant_purchase_price_value}
-                variant_landing_cost_value: ${variant_landing_cost_value}
-                variant_mrp_value: ${variant_mrp_value}
-                variant_selling_discount_value: ${variant_selling_discount_value}
-                variant_selling_price_value: ${variant_selling_price_value}
-                variant_selling_margin_value: ${variant_selling_margin_value}
-            `);
+            // console.log(`
+            //     FLAG usePurchaseTax: ${usePurchaseTax}
+            //     variant_purchase_price_value: ${variant_purchase_price_value}
+            //     variant_landing_cost_value: ${variant_landing_cost_value}
+            //     variant_mrp_value: ${variant_mrp_value}
+            //     variant_selling_discount_value: ${variant_selling_discount_value}
+            //     variant_selling_price_value: ${variant_selling_price_value}
+            //     variant_selling_margin_value: ${variant_selling_margin_value}
+            // `);
 
             update_changes();
         }
 
-        variant_mrp.addEventListener("input", step2);
-        variant_selling_discount.addEventListener("input", step2);
+        variant_mrp.addEventListener("change", step2);
+        variant_selling_discount.addEventListener("change", step2);
 
         function update_changes() {
             variant_purchase_price.value = variant_purchase_price_value.toFixed(2);
