@@ -122,17 +122,7 @@ class InventoryController extends Controller
             $nextItemCode = $prefix . $nextNumber;
         }
         
-         return view('test2', compact(
-            'categories',
-            'brands',
-            'subbrands',
-            'uoms',
-            'purchaseTaxes',
-            'salesTaxes',
-            'nextItemCode'
-        ));
-    
-        // return view('inventory_productcreate', compact(
+        //  return view('test2', compact(
         //     'categories',
         //     'brands',
         //     'subbrands',
@@ -141,6 +131,16 @@ class InventoryController extends Controller
         //     'salesTaxes',
         //     'nextItemCode'
         // ));
+    
+        return view('inventory_productcreate', compact(
+            'categories',
+            'brands',
+            'subbrands',
+            'uoms',
+            'purchaseTaxes',
+            'salesTaxes',
+            'nextItemCode'
+        ));
     }
 
     
